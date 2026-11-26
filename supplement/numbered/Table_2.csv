@@ -1,0 +1,7 @@
+Encoder,Representation,Ridge R²,MLP R²,Standardized descriptor distance
+Phikon-v2,M1,0.7222,0.7579,0.6614
+Phikon-v2,M4–GINE,0.7220,0.7573,0.6560
+Phikon-v2,M4–TransformerConv,0.7220,0.7570,0.6548
+UNI,M1,0.7234,0.7599,0.6607
+UNI,M4–GINE,0.7234,0.7601,0.6609
+UNI,M4–TransformerConv,0.7234,0.7601,0.6610

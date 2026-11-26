@@ -1,0 +1,70 @@
+{
+  "epochs": 120,
+  "training": {
+    "amp": false,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "decay_scope": "all_trainable_parameters_one_group",
+    "eps": 1e-08,
+    "gradient_clipping": null,
+    "label_smoothing": 0,
+    "loss": "unweighted_cross_entropy",
+    "lr": 0.001,
+    "optimizer": "AdamW",
+    "precision": "float32",
+    "schedule": "ReduceLROnPlateau",
+    "tf32": false,
+    "weight_decay": 0.0001
+  },
+  "sampling": {
+    "address_order": "canonical class pools; continuous class passes; defer current-round overlaps on wrap; shuffled round labels retain class queue order; continuous interval slices",
+    "batch_graphs": 1024,
+    "generator": "PCG64([seed,1,3,class_id,pass]); labels=PCG64([seed,1,4,round])",
+    "native_plan_quantum": 64,
+    "scheme": "class_quota_rotation_v1",
+    "scheme_version": 1,
+    "seed": 20261101
+  },
+  "plateau": {
+    "cooldown": 1,
+    "eps": 1e-08,
+    "factor": 0.5,
+    "min_lr": 1e-05,
+    "mode": "max",
+    "patience": 6,
+    "threshold": 0.0001,
+    "threshold_mode": "abs"
+  },
+  "stop": {
+    "epochs_after_last_actual_lr_drop": 5,
+    "max_epoch_total": 120,
+    "min_stop_epoch": 30,
+    "no_new_raw_best_epochs": 24
+  },
+  "batch_size": 1024,
+  "normalization": {
+    "density_fit": "ALL_TRAIN_unweighted_windows_ddof0",
+    "density_mean": 6304.61057950927,
+    "density_std": 2978.1153487484594
+  },
+  "initialization": {
+    "gine": {
+      "expected_model_sha256": "1fd26b48c33e7e08e816f923714c56b532e9e2a5a7c234422202bee13326a0a9",
+      "method": "gine4-common-start-v1: CPU seeded untrained weights and zero AdamW moments",
+      "seed": 20261102
+    },
+    "tc": {
+      "expected_model_sha256": "7470559d9eda60669d0f67423470f62bdf2c90d405df23ec01ab4c4073264b09",
+      "method": "tc-fresh-cpu-v1: seeded untrained TransformerConv and zero AdamW moments",
+      "seed": 20261102
+    }
+  },
+  "first_plan_sha256": "3345becd888ea07838214d10f59d709f50af89d5fc929310fce7e8a8a376e540",
+  "export_batch": {
+    "gine": 512,
+    "tc": 512
+  },
+  "constant_intervals": 10
+}

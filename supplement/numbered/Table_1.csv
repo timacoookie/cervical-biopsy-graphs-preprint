@@ -1,0 +1,5 @@
+Encoder,M4 teacher,M1 macro-F1,M4 macro-F1,M4 minus M1 (pp),98.75% CI (pp)
+Phikon-v2,GINE,0.78321,0.78540,+0.220,"[-0.777, +1.235]"
+Phikon-v2,TransformerConv,0.78321,0.78583,+0.262,"[-0.474, +0.999]"
+UNI,GINE,0.79970,0.79979,+0.009,"[-0.981, +0.991]"
+UNI,TransformerConv,0.79970,0.79232,-0.738,"[-1.725, +0.213]"

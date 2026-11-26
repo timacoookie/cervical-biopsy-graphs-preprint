@@ -1,0 +1,122 @@
+{
+  "science": {
+    "bag_loss_weight": 0.7,
+    "best_rule": "macro_f1_desc_slide_ce_asc_epoch_asc",
+    "class_weighting": "none",
+    "instance_loss_weight": 0.3,
+    "max_epochs": 50,
+    "missing_valid_class": "refuse",
+    "model": {
+      "dropout": 0.0,
+      "feature_normalization": "none",
+      "gate": true,
+      "input_dim": 1024,
+      "instance_loss": "cross_entropy_mean",
+      "instance_normalization": "mean_of_four_class_branch_means",
+      "instance_ties": "stable_descending_patch_order_disjoint_ends",
+      "k_sample": 8,
+      "n_classes": 4,
+      "name": "CLAM_MB",
+      "size": "small",
+      "subtyping": true
+    },
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "lr": 0.0002,
+      "name": "Adam",
+      "weight_decay": 1e-05
+    },
+    "patience": 10,
+    "precision": "fp32",
+    "scheduler": null,
+    "small_bag_rule": "N1_15_full_slide_ce_no_instance"
+  },
+  "native": {
+    "git_head": "53e2409d4a8189c682c173382964a85f114f923c",
+    "model_sha256": "49bf637e4dc0f952d98cc2ebab0b48032653755cdf774eebca00469821a4c24e"
+  },
+  "protocol": {
+    "primary": {
+      "metric": "ordinary unweighted four-class WSI macro-F1",
+      "contrast": "M4 minus M1",
+      "lambda_adapter": 0.3,
+      "encoders": [
+        "phikon",
+        "uni"
+      ],
+      "teachers": [
+        "GINE",
+        "TC"
+      ],
+      "family_size": 4,
+      "estimand": "mean of three matched per-seed macro-F1 differences on the identical primary WSI set",
+      "report_pp": true,
+      "fwer_intervals": "two-sided percentile 98.75% per contrast (Bonferroni); ordinary 95% also shown descriptively",
+      "global_minimum_effect_margin": null
+    },
+    "bootstrap": {
+      "replicates": 20000,
+      "seed": 20261109,
+      "unit": "whole WSI",
+      "strata": "observed true class x StainingSiteID",
+      "shared_across_all_models_and_seeds": "shared within identical comparison roster and strata, including all 18 co-primary runs on C18",
+      "quantiles": {
+        "descriptive": [
+          0.025,
+          0.975
+        ],
+        "four_co_primary": [
+          0.00625,
+          0.99375
+        ]
+      },
+      "subgroups": [
+        "all",
+        "seen_1_2_3_4_5_7",
+        "held_6_8",
+        "held_6",
+        "held_8",
+        "each_seen_site_descriptive"
+      ],
+      "missing_true_class": {
+        "macro_f1_4": "NA",
+        "per_class": "report support and defined metrics"
+      },
+      "verified_patient_repeats": "amend before outcome analysis; keep patient cluster together; do not split patient by WSI strata",
+      "generator": "numpy.random.PCG64",
+      "quantile_interpolation": "linear",
+      "missing_site": "keep in overall analysis with explicit unknown-site stratum; report",
+      "invalid_replicates": "Store NA with reason, count requested/defined/undefined, never redraw; report percentile of finite draws and NA if none are defined."
+    },
+    "decision": {
+      "class_order": [
+        "normal_inflammation",
+        "low_grade",
+        "high_grade",
+        "malignant"
+      ],
+      "primary": "argmax of four saved probabilities separately per seed",
+      "tie": "first maximum in saved class order",
+      "binary_secondary": "p_high_grade+p_malignant >= 0.50",
+      "primary_ensemble": false
+    }
+  },
+  "device": "cuda",
+  "runtime": {
+    "adapter_batch_rows": 8192,
+    "clam_block_rows": 8192,
+    "qc_batch_size": 16,
+    "encoder_batch_sizes": {
+      "phikon": 128,
+      "uni": 128
+    }
+  },
+  "pixels": {
+    "weights_sha256": "cda7506dbb2e21be1410077d4f55632e7073fe068cf318df8fbc185a66806ecf",
+    "tissue_weights_sha256": "dc868f605da37b47483ed886f1f999b52a8f1937da59826c03772d8df371f1ae"
+  }
+}

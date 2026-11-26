@@ -1,0 +1,290 @@
+{
+  "mlp15": {
+    "source_best_sha256": "90f1dbdf224d90cb9bc5ab2c272fd042660cd2a9d8f12f7e63c59ea32aabf5c2",
+    "selection_step": 14,
+    "selection_receipt_sha256": "26c07ccae4df65d4b63f8b174fdfdb452ee1df30181492aebf71ff66a361522a",
+    "protocol_sha256": "c11ab878f15c415f9a9d8a46e7d12c4f05b79ebb1b5b486786c0756f1c0b6f71"
+  },
+  "gine": {
+    "source_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "selection_step": 5,
+    "selection_receipt_sha256": "684548319d26897e1720f7072636f2203faccdd1fa449c2a9d37987335fcaa8a",
+    "protocol_sha256": "1ae32a3e828631ae44b95160548f5cc744da8a99a0c42d36834b1c5d87fc978d"
+  },
+  "tc": {
+    "source_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "selection_step": 6,
+    "selection_receipt_sha256": "ccf1b95a08cd0e668979a28973dbedbe80ed14e040a1a19f504dbbe547a1ca89",
+    "protocol_sha256": "1ae32a3e828631ae44b95160548f5cc744da8a99a0c42d36834b1c5d87fc978d"
+  },
+  "phikon/M1": {
+    "source_best_sha256": "9ff7f41e6c8762a99781de28b49bc43b81565300001046be4936effa11795478",
+    "selection_step": 4,
+    "selection_receipt_sha256": "4a93fec2238fdc1e9ef4173cf705497cf81f7510a280b02393576e0e21839ca7",
+    "fit_config_sha256": "21e5dcc82dc1297c3bf6ee0920270099d3033647af3ef9ca33f8c371dfddba1e",
+    "run_binding_sha256": "256a682139104005540f930c9e334e7c85f01e298b105332155dd6aadca6ad1e",
+    "teacher_best_sha256": null,
+    "protocol_sha256": "e3f2039a316da489ceb17a635522ad1f2564e3ea84552116edef101465ef84c1"
+  },
+  "phikon/M2-L0.3": {
+    "source_best_sha256": "f7b5370e61c0911dce6f71a115d0b14153295ef79a6e4cff4ace0d6633966bcd",
+    "selection_step": 4,
+    "selection_receipt_sha256": "e599f4345813a80a389ecf439d6c2e901f52b0be890dbdd9134cf70565df0764",
+    "fit_config_sha256": "0d89b1044915c52a3d8fae3c54a178e607c15138b481b3c549d32fd3bebb9da1",
+    "run_binding_sha256": "9d949b11679c11d830272c0bcfc0a698c896813383275d86183542e65e38e486",
+    "teacher_best_sha256": "90f1dbdf224d90cb9bc5ab2c272fd042660cd2a9d8f12f7e63c59ea32aabf5c2",
+    "protocol_sha256": "aed1229d14c11de57cd6cae6a1b7d43e15d2ebc9d9d43772fc184644a6b596b8"
+  },
+  "phikon/M2-L1.0": {
+    "source_best_sha256": "f4486d57ab32900aa7847a3564006280869b9e53f6406e9e75ba71c1744c3961",
+    "selection_step": 4,
+    "selection_receipt_sha256": "feac08f842db79843a27d329c0def0af67669138ad514980d25704b67bdde865",
+    "fit_config_sha256": "65f0a3cf299af331a2dfa6630df364ab0919582e1d92d020974cb30ddf7c9f9d",
+    "run_binding_sha256": "d47e8f443acef0642ea4ccf2ac45f0b72b17b842f7bd21f21cdc3cba3d137362",
+    "teacher_best_sha256": "90f1dbdf224d90cb9bc5ab2c272fd042660cd2a9d8f12f7e63c59ea32aabf5c2",
+    "protocol_sha256": "58babad27557008bd00ffd6b2166031945b13e5d93c07ab333542c8fec03c8b3"
+  },
+  "phikon/M3-GINE-L0.3": {
+    "source_best_sha256": "b308007f576b46ce4bcfc917612e253cab6fc8ad9f46f946747c3a15e17ff62e",
+    "selection_step": 4,
+    "selection_receipt_sha256": "fe3f512cb16a14ff36dfb36654166b05ed78e28de24ee5e25ec3b4ae7f53f926",
+    "fit_config_sha256": "344c633975de2c4de2f3dfffa706ec09d364408f9aeb27b2595f3f50647c8a62",
+    "run_binding_sha256": "140726a848668c85e0948ba18b9c78831895771894735aa8e4ad04f66cc60706",
+    "teacher_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "protocol_sha256": "41454c45123d988a7ef76fab1d6c533213d4087d96acec1ca9c13589f84bc885"
+  },
+  "phikon/M3-GINE-L1.0": {
+    "source_best_sha256": "dd44f9d44bf2d80b3ca784a6f980630ad95d5b9b27e13b915aa2b81e4acf9363",
+    "selection_step": 6,
+    "selection_receipt_sha256": "ba00b2af00051340fedd84d8a646537f5ded403b1b2fb168ba34c1c9169dd685",
+    "fit_config_sha256": "3155ae1dc104f16df6bb3339d73296fafa0511550e71efe882970b285735c43c",
+    "run_binding_sha256": "446a8e5b5720ae73976ed65e6813a4a668b2741af0ca059b7bdfb9e18461136e",
+    "teacher_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "protocol_sha256": "42bdba7695db72dcf0917c2ec23b9339bd06ed760194588f7c6289ce80802ee1"
+  },
+  "phikon/M3-TC-L0.3": {
+    "source_best_sha256": "d3f6737346bfa13f074190bae464830ccc43e9da40764adddd93cebd13b529b2",
+    "selection_step": 4,
+    "selection_receipt_sha256": "02c8916672026c14ddbc1a71ec58ad5b2335fd99c1dac63cafa3f09083a35b7a",
+    "fit_config_sha256": "348eecbd8c5d26e5902f7fbcb77fdfaa3788e400625a37a0214925ac006ebd06",
+    "run_binding_sha256": "ce6913f8a5357bea088ebae791738f86476afb61c02b72f4e19ef968c24d4cae",
+    "teacher_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "protocol_sha256": "3ce4470c5984ec3850884360e4e45c12da85d3588d0f0f3b3814d7d8ef1b795f"
+  },
+  "phikon/M3-TC-L1.0": {
+    "source_best_sha256": "12bb1026756b500b96e938c9d5774a75bf15c944c9b09ecc91d6b75e4d7ea5a9",
+    "selection_step": 4,
+    "selection_receipt_sha256": "dd249725d200537c9ce91ad6249c585b8dbf48f48fa9974d36f4727e1710995b",
+    "fit_config_sha256": "bf5a02d2c0e3ce4ea824c6539d64bd8700cb1d3a1be264892f55818b94d6952d",
+    "run_binding_sha256": "41f0eb580e1974441661a61933d6461cd3ad32aee159b96708ca32ea109a2fb8",
+    "teacher_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "protocol_sha256": "41e47d907e5f7491b153c1c7d6b7aa9e3375c51c3a6aeee6fc488d1d9762a58e"
+  },
+  "phikon/M4-GINE-L0.3": {
+    "source_best_sha256": "83474d96779868cc36a0253dcfbf8dbb0e2a2d122ae1efa170822c6a560acf94",
+    "selection_step": 4,
+    "selection_receipt_sha256": "5fca9a9746213e272929dc54e5050df6e892ac2d14fa2a83de9ef315d9a6b802",
+    "fit_config_sha256": "6be889383a4eccfca606a737152c626966faa956086f1044e76a8735719e8dec",
+    "run_binding_sha256": "f07e73dcbb8557b307b7be3c1faa205184054aa697bcfeda1f27f517aab8064e",
+    "teacher_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "protocol_sha256": "e25ff04d3d5d98c204d6e2cc25b51d08446652c7ca3fa82d317a064b6b6fa440"
+  },
+  "phikon/M4-GINE-L1.0": {
+    "source_best_sha256": "8ad4b45b3335346b554ca95e4577b6fdd38cd985d67949ab349f56555e794b4a",
+    "selection_step": 4,
+    "selection_receipt_sha256": "ffd5c350a66d3b1b3246b716491a83ac3f9b10130e8bf5d186d6be34e54d4e93",
+    "fit_config_sha256": "0792bc852a34237d28640fc8b4677a16e41410ed01995b30f68e117147cae001",
+    "run_binding_sha256": "7d9a9c425db73c262f36aa57d498cd6646e835dc4f0462a56a7eb3f98cf8b79d",
+    "teacher_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "protocol_sha256": "729b9e2468c3bdb93e3f28f46be79f8154058fbcb2eaa763c718e95daa1067e7"
+  },
+  "phikon/M4-TC-L0.3": {
+    "source_best_sha256": "1a7a56310862416b9f65903510812ae0cfc1c7f41aeda9e037b847e1d83f6010",
+    "selection_step": 4,
+    "selection_receipt_sha256": "a0320272c472519c7f5fa6cf98480db2f97941249835982c248ad494d2048f72",
+    "fit_config_sha256": "095e5226af19fdc8340cb35cfffe0d97095f637a47a2fb070d703e48ac3fbd82",
+    "run_binding_sha256": "6747ecd6268bfd14da62c24ab06a6a8e5338bfed81df9c879c012b5811736a50",
+    "teacher_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "protocol_sha256": "05251a2bd2139bc76a340d57c503ecc14cbff0c10fb4aa7c4a100cfa62face4d"
+  },
+  "phikon/M4-TC-L1.0": {
+    "source_best_sha256": "2eeae8d20cbbff3cbd7925d33e044ee300dc486c05e627b2f0a9aa4a7ea8967f",
+    "selection_step": 4,
+    "selection_receipt_sha256": "1a5bf79b84f4076600893d23715911649c2f4a30776826500879438e6cc4c3cb",
+    "fit_config_sha256": "b9303ec27353537ef5593d44933cc75086dc7cfc1873914eb015b3baa0912acf",
+    "run_binding_sha256": "0c19a42b948bf9834729d96c8f9ba21d3a32d53f5be8d8cabd35a4835aa4eb51",
+    "teacher_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "protocol_sha256": "9f54a11beb4098dc6466a4b627763028a9bf07747ae0a78f24b60fb665b8aa59"
+  },
+  "phikon/M5-GINE-L0.3": {
+    "source_best_sha256": "9417eb18133d8fadcd4a2aa94bf32c462fad3c56786dc60eb7fbe76d3432ae0c",
+    "selection_step": 4,
+    "selection_receipt_sha256": "97bfce9a38be31a55a320d20b105391e4272e1db86926a8503925df215c6dc7f",
+    "fit_config_sha256": "8eb278dd85a95894612310879474fc7de22c42a9baf8c4478bce47d6e958dc9b",
+    "run_binding_sha256": "a4a0333fed7a392b9ad163853726e74fe425ff570ee802e2059a856b2adadb6f",
+    "teacher_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "protocol_sha256": "ce5a1e91a2f56d9f024a22b57c88a2e7d6f4882bfd0364892e02566cd0d6c98a"
+  },
+  "phikon/M5-GINE-L1.0": {
+    "source_best_sha256": "3cea0f221681a03081027553f7f048bdcabc8d426b8b0bfe3b5cb230dc5ca436",
+    "selection_step": 4,
+    "selection_receipt_sha256": "2e2ecb15673f6628e97aeaf0bf5e19bfc79edbdc58204c352f0dfcab6f78dbc1",
+    "fit_config_sha256": "e91c7a043852cb330ad96836c020eb91060caa18eb2ea010236849d85e6be912",
+    "run_binding_sha256": "db6a58ec82cd15db6dcf852403c24893cf2bb60c664936b9bc7758fc2f58c1e7",
+    "teacher_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "protocol_sha256": "da042207d26a7b307f009a2dbae0f4c7e4397bc902a8101c6e2facb0f9c127c0"
+  },
+  "phikon/M5-TC-L0.3": {
+    "source_best_sha256": "4eda6e48a70bb8fb10de49414c1f28f8edf08ee628fbb3f6267cf821bca9326d",
+    "selection_step": 4,
+    "selection_receipt_sha256": "0b40e18dd3ad07c8bb373460dc5df5ef51bb2842544482bc4841dec78abcefe9",
+    "fit_config_sha256": "76d62b51b13312b0fa1fe3d3cd728f58fb0736f8cc4d1dbec1daa36e4dd2ea1a",
+    "run_binding_sha256": "a365c660de084bcc2cbd836679e3f7eaa6c62ab20032b15b48bfcc7c46409c0d",
+    "teacher_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "protocol_sha256": "66f2a17deca3aec8354c5d46901c5fcf88ecd4e52a3b9ae15798412bb3a3f31b"
+  },
+  "phikon/M5-TC-L1.0": {
+    "source_best_sha256": "b76d77a25b73c265efec8b9d169a0c9c9c518ef281e669b5963900d783e105d2",
+    "selection_step": 4,
+    "selection_receipt_sha256": "cbac311994396a559edfdc87cde7ebc474f4644002659a136b7c88f17db3c7cf",
+    "fit_config_sha256": "fe7471f1fd068ae1d3a8a95285f592f7ee7a4720c44d13302e29058872027605",
+    "run_binding_sha256": "b69e0272c2d12eded0a10d2665d732921a27dd45c8cf76157eabd873608df283",
+    "teacher_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "protocol_sha256": "7cd4e1c276c1d9c51dc72d0546fb37df12d8b53d055b7a3e0cea2ab43fd42750"
+  },
+  "uni/M1": {
+    "source_best_sha256": "aab818e37451e0a0e88bfc2013b2e7e95c0982f6c8c609e5deb87f528dea7c79",
+    "selection_step": 6,
+    "selection_receipt_sha256": "359af6ecc03718c8d3c8b6fca38a24bb385b2c69eac063fc3abe5fead728dd15",
+    "fit_config_sha256": "21e5dcc82dc1297c3bf6ee0920270099d3033647af3ef9ca33f8c371dfddba1e",
+    "run_binding_sha256": "6cb538519fbebce7fb6fc197cd8cc31cb8c49029736276a2c998e3f9b302c2a4",
+    "teacher_best_sha256": null,
+    "protocol_sha256": "e3f2039a316da489ceb17a635522ad1f2564e3ea84552116edef101465ef84c1"
+  },
+  "uni/M2-L0.3": {
+    "source_best_sha256": "c434da38d690f254e60eed81d5931fa5f180c373c9b2652bf1b54d5da89da00e",
+    "selection_step": 6,
+    "selection_receipt_sha256": "485a4be9924a47cfb577361035946955a3a9d5184004fc6eb80d35fcc1ec0483",
+    "fit_config_sha256": "0d89b1044915c52a3d8fae3c54a178e607c15138b481b3c549d32fd3bebb9da1",
+    "run_binding_sha256": "e930efd98d994bacce06506137fc6992614ca01d4d7d1ac407e9d0f4cc19f554",
+    "teacher_best_sha256": "90f1dbdf224d90cb9bc5ab2c272fd042660cd2a9d8f12f7e63c59ea32aabf5c2",
+    "protocol_sha256": "aed1229d14c11de57cd6cae6a1b7d43e15d2ebc9d9d43772fc184644a6b596b8"
+  },
+  "uni/M2-L1.0": {
+    "source_best_sha256": "bc57c3df3d7e875d665aae5415ac957f3345c4f84998680ef7b1ad7805c02cdb",
+    "selection_step": 14,
+    "selection_receipt_sha256": "b0d6963f39244eff075e153e0654b90207f3a0317475958c93dea8e608af261a",
+    "fit_config_sha256": "65f0a3cf299af331a2dfa6630df364ab0919582e1d92d020974cb30ddf7c9f9d",
+    "run_binding_sha256": "43df4ac98ac07335d9edcb81fc9aade159b2468df9651eba720e58a3220b8a49",
+    "teacher_best_sha256": "90f1dbdf224d90cb9bc5ab2c272fd042660cd2a9d8f12f7e63c59ea32aabf5c2",
+    "protocol_sha256": "58babad27557008bd00ffd6b2166031945b13e5d93c07ab333542c8fec03c8b3"
+  },
+  "uni/M3-GINE-L0.3": {
+    "source_best_sha256": "9c2789bb6d7413eaa4097cd0e2fa6ce5490abd3fc0139ba444de91c8c93952fe",
+    "selection_step": 11,
+    "selection_receipt_sha256": "fc7faceb78b002cf31986c5659a1c7ff97b2dd23539c40e9e8f27f2c27d35d76",
+    "fit_config_sha256": "344c633975de2c4de2f3dfffa706ec09d364408f9aeb27b2595f3f50647c8a62",
+    "run_binding_sha256": "b7938d5dc535b9f7525df0a829912bd27c70143825cccec5cb7d174bfba9f7cb",
+    "teacher_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "protocol_sha256": "41454c45123d988a7ef76fab1d6c533213d4087d96acec1ca9c13589f84bc885"
+  },
+  "uni/M3-GINE-L1.0": {
+    "source_best_sha256": "7164edd96ad6c1b9bfb85471369de22a7fe9aa5351371c746fa7da13e1990d24",
+    "selection_step": 13,
+    "selection_receipt_sha256": "93b8224034ebb7208c446081237d57e4f9ac97271769d52bb7474d9de4988d57",
+    "fit_config_sha256": "3155ae1dc104f16df6bb3339d73296fafa0511550e71efe882970b285735c43c",
+    "run_binding_sha256": "daf8e99437fe8b65576c9b6e6c357f3235d037597eb46e2dcb5080905459894c",
+    "teacher_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "protocol_sha256": "42bdba7695db72dcf0917c2ec23b9339bd06ed760194588f7c6289ce80802ee1"
+  },
+  "uni/M3-TC-L0.3": {
+    "source_best_sha256": "9cedb3b4c199e92b08451ecb551b9db95203d0c039d755a92520a1a56a11eeff",
+    "selection_step": 11,
+    "selection_receipt_sha256": "9b6d665a269e1abe61afad6458a197b717a6efb264aee74052418ce6b9ab927a",
+    "fit_config_sha256": "348eecbd8c5d26e5902f7fbcb77fdfaa3788e400625a37a0214925ac006ebd06",
+    "run_binding_sha256": "39a21ffaf5242c5f6f58440caf5c21102ac14eea2b9b853553d2bf2df68a8974",
+    "teacher_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "protocol_sha256": "3ce4470c5984ec3850884360e4e45c12da85d3588d0f0f3b3814d7d8ef1b795f"
+  },
+  "uni/M3-TC-L1.0": {
+    "source_best_sha256": "250dd1f882fed36453411b08b8b70f467740610e4243549481adb4e38cee22df",
+    "selection_step": 13,
+    "selection_receipt_sha256": "496017cf21cc86dfea54b1aef020d159673bb577d914180404a958759509764e",
+    "fit_config_sha256": "bf5a02d2c0e3ce4ea824c6539d64bd8700cb1d3a1be264892f55818b94d6952d",
+    "run_binding_sha256": "908eec7254997b1d89221a782ed6b01bb0260817aa75044ab2e0cf735f888bac",
+    "teacher_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "protocol_sha256": "41e47d907e5f7491b153c1c7d6b7aa9e3375c51c3a6aeee6fc488d1d9762a58e"
+  },
+  "uni/M4-GINE-L0.3": {
+    "source_best_sha256": "de203a0aa6ae1f497b274a2cb62d822d480120c1ae1f83ff344f95070a68e4ab",
+    "selection_step": 6,
+    "selection_receipt_sha256": "091cfefe62f2c145042e7ffeb94f22eb4c1d6539fc6b77f2c976cc2983046629",
+    "fit_config_sha256": "6be889383a4eccfca606a737152c626966faa956086f1044e76a8735719e8dec",
+    "run_binding_sha256": "102d1f7f7c976fb189373cca58eece84ab4a9550181188179f3357954534e3f1",
+    "teacher_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "protocol_sha256": "e25ff04d3d5d98c204d6e2cc25b51d08446652c7ca3fa82d317a064b6b6fa440"
+  },
+  "uni/M4-GINE-L1.0": {
+    "source_best_sha256": "ae1ac97edcc733d999dfcdaa7022ca7a48d626358cdb02db93f7ba0f9723e32c",
+    "selection_step": 14,
+    "selection_receipt_sha256": "1c224d1f845e59746e2365aec287be84419920364db880df79e197af6a99c5d5",
+    "fit_config_sha256": "0792bc852a34237d28640fc8b4677a16e41410ed01995b30f68e117147cae001",
+    "run_binding_sha256": "ae347b95dbea98b5ef0965bcdca34666b2e1d22ecb13f9b6941d965cf3662a5a",
+    "teacher_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "protocol_sha256": "729b9e2468c3bdb93e3f28f46be79f8154058fbcb2eaa763c718e95daa1067e7"
+  },
+  "uni/M4-TC-L0.3": {
+    "source_best_sha256": "ca9de9708fd575dea09b0315bcc020847564663e124e965c1b2ae9f6b458fa85",
+    "selection_step": 6,
+    "selection_receipt_sha256": "16d04f7b6070e0d55c51279a9e76234455f95926cc779da2dcd74f860993d6db",
+    "fit_config_sha256": "095e5226af19fdc8340cb35cfffe0d97095f637a47a2fb070d703e48ac3fbd82",
+    "run_binding_sha256": "f1fe53c80287c3ffa0b4a22a8d3ee16b23db984243385720d70bf50e2ce1ffd3",
+    "teacher_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "protocol_sha256": "05251a2bd2139bc76a340d57c503ecc14cbff0c10fb4aa7c4a100cfa62face4d"
+  },
+  "uni/M4-TC-L1.0": {
+    "source_best_sha256": "3c49497157c09210542ad55c9bb1149895922ff52ad71b999e48dd5b0ea787cb",
+    "selection_step": 14,
+    "selection_receipt_sha256": "43ababcfbac1ef3c8366b7fa7805610d6964121cb2464aeba7bf54b53e288829",
+    "fit_config_sha256": "b9303ec27353537ef5593d44933cc75086dc7cfc1873914eb015b3baa0912acf",
+    "run_binding_sha256": "98a07e5e246f2b7e223e4a7dd0c81a77c9e9a5cfac4db18906205f2ca691d55b",
+    "teacher_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "protocol_sha256": "9f54a11beb4098dc6466a4b627763028a9bf07747ae0a78f24b60fb665b8aa59"
+  },
+  "uni/M5-GINE-L0.3": {
+    "source_best_sha256": "c5beccb9c101324e04ec2412afb7ab51c9fd63e14bac2816426ad12c04084f4f",
+    "selection_step": 6,
+    "selection_receipt_sha256": "75a5a5030e856b3c4c5970e44e10fa505eceac0754af5864f15369ae1d5cdcc6",
+    "fit_config_sha256": "8eb278dd85a95894612310879474fc7de22c42a9baf8c4478bce47d6e958dc9b",
+    "run_binding_sha256": "5ce4a87c9b6a03c40117273d4a1487e7561d74d7fbee9b41e8f6fb8a89cdb891",
+    "teacher_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "protocol_sha256": "ce5a1e91a2f56d9f024a22b57c88a2e7d6f4882bfd0364892e02566cd0d6c98a"
+  },
+  "uni/M5-GINE-L1.0": {
+    "source_best_sha256": "5295cf17b2dde8277615bab1472be90dd9580ed59e53c7826c36d8ccfd054358",
+    "selection_step": 6,
+    "selection_receipt_sha256": "f67901abce36a1f99491efe5fbb08c4db38fa1ec197e0dc152ace2c19b67036f",
+    "fit_config_sha256": "e91c7a043852cb330ad96836c020eb91060caa18eb2ea010236849d85e6be912",
+    "run_binding_sha256": "292b5ec1d2bed13aa7f2e2641ffa7e545054612f11b1909754af8c6e4755ed36",
+    "teacher_best_sha256": "a43b364fbf5844c7a67e695d3166500d08b62b5c9f6cd7b996768db26b907f5b",
+    "protocol_sha256": "da042207d26a7b307f009a2dbae0f4c7e4397bc902a8101c6e2facb0f9c127c0"
+  },
+  "uni/M5-TC-L0.3": {
+    "source_best_sha256": "3847047c93eb483bdcc9de9121a7c52ac1d4790539f08bd8aca9f9b1bc400ae8",
+    "selection_step": 6,
+    "selection_receipt_sha256": "bb996e355e193452c8866d710cb3d2e873a4c41a4f265ce8b3bdf915e87d25a0",
+    "fit_config_sha256": "76d62b51b13312b0fa1fe3d3cd728f58fb0736f8cc4d1dbec1daa36e4dd2ea1a",
+    "run_binding_sha256": "c850391a438b427f5505c6a9a79cc83afaa22f04cda086401b1484454de55267",
+    "teacher_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "protocol_sha256": "66f2a17deca3aec8354c5d46901c5fcf88ecd4e52a3b9ae15798412bb3a3f31b"
+  },
+  "uni/M5-TC-L1.0": {
+    "source_best_sha256": "6e9d35108bb4cde4384e48787eb196ab1640037fe74a8306f377aa48dd0b3181",
+    "selection_step": 6,
+    "selection_receipt_sha256": "fa0301a9e71afe2b0f6724e824873ba8f994614c935e08d68142beaec1c2315f",
+    "fit_config_sha256": "fe7471f1fd068ae1d3a8a95285f592f7ee7a4720c44d13302e29058872027605",
+    "run_binding_sha256": "beec935e53392376658d738d4f6165f958fcd24c7b62a819304d111083397a6b",
+    "teacher_best_sha256": "3e3cf80a3d1567eff389b7226958de6e81204adbc34c71431487f00a5bc5fabf",
+    "protocol_sha256": "7cd4e1c276c1d9c51dc72d0546fb37df12d8b53d055b7a3e0cea2ab43fd42750"
+  }
+}

@@ -1,0 +1,8 @@
+encoder,teacher,slide,reference_class,accepted_windows,removed_windows,individual_effect_pp
+phikon,GINE,A,normal/inflammation,58,12,-7.9597845649422645
+uni,GINE,A,normal/inflammation,58,12,-3.656567430071097
+uni,TransformerConv,A,normal/inflammation,58,12,0.018151442220387205
+phikon,GINE,B,normal/inflammation,23,5,0.1441209399318938
+phikon,TransformerConv,B,normal/inflammation,23,5,0.17982413174492579
+uni,GINE,B,normal/inflammation,23,5,-6.080319952711539
+uni,TransformerConv,B,normal/inflammation,23,5,-3.927939680083845

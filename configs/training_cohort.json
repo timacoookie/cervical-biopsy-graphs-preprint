@@ -1,0 +1,30 @@
+{
+  "splits": [
+    "train",
+    "valid"
+  ],
+  "train": {
+    "class_counts": [
+      165612,
+      31995,
+      37773,
+      790277
+    ],
+    "ordered_uid_sha256": "b71a8600887def813499c032c6266e377b217b63058312df98c541f1b1979129",
+    "windows": 1025657,
+    "wsis": 1134,
+    "ordered_wsi_patch_sha256": "e6bc2d6af7081cd34a6e8f8fa7cda595b64ba0bb9692fd34638a5e8396307526"
+  },
+  "valid": {
+    "class_counts": [
+      82642,
+      15080,
+      18644,
+      373956
+    ],
+    "ordered_uid_sha256": "c4b1b67f07205815532039035b6ef0ef02f5dde491b9229c831753937ec43b87",
+    "windows": 490322,
+    "wsis": 563,
+    "ordered_wsi_patch_sha256": "a3dbe41b75e388e81bbff5b123e6b916028dc31d823598c2a72e23952d70c421"
+  }
+}

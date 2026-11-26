@@ -1,0 +1,389 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "case_id": "case_001",
+      "file": "locators/case_001.png",
+      "level0_bounds": [
+        1802,
+        1567,
+        35178,
+        21273
+      ],
+      "image_size": [
+        1800,
+        1063
+      ],
+      "sha256_rgb": "0e027681c7094cc197abc193c9367d18a594c96c88d3cbec316be7f48625ca65",
+      "sha256_png": "c01ee04414818b999f7e287ce1e68bdfe1731b1b2a3c13fa1ec7c79c70010c3d"
+    },
+    {
+      "case_id": "case_002",
+      "file": "locators/case_002.png",
+      "level0_bounds": [
+        100906,
+        996,
+        122182,
+        36595
+      ],
+      "image_size": [
+        1076,
+        1800
+      ],
+      "sha256_rgb": "753bd13d8c4b805cbec2f13b58a30129960e2c38a76fb3f4304d3e1e1b2031ad",
+      "sha256_png": "e652a3d8bcd58cbcaf576625fa96187eeaf13825f81ed507dd477ac0a1978cac"
+    },
+    {
+      "case_id": "case_003",
+      "file": "locators/case_003.png",
+      "level0_bounds": [
+        111634,
+        914,
+        126518,
+        29639
+      ],
+      "image_size": [
+        933,
+        1800
+      ],
+      "sha256_rgb": "7d9b5eb753af1cc01c2a87bd91f9e1dfedbfe9b2367ece5cd18517a700201f08",
+      "sha256_png": "be7f7950d5f239cd9c4ecc102f70758943064cad4b6d022612892e3d5689d47d"
+    },
+    {
+      "case_id": "case_004",
+      "file": "locators/case_004.png",
+      "level0_bounds": [
+        2038,
+        1273,
+        21170,
+        25012
+      ],
+      "image_size": [
+        1451,
+        1800
+      ],
+      "sha256_rgb": "39103bc6fb6e5329725432f4102036c7ab6901ed03b43acd9c87295d9c367f09",
+      "sha256_png": "e0a33207565efcd6cb77b524e756c8998e6ff40d34714cef75823aa1cf241f5a"
+    },
+    {
+      "case_id": "case_005",
+      "file": "locators/case_005.png",
+      "level0_bounds": [
+        1484,
+        0,
+        41222,
+        26620
+      ],
+      "image_size": [
+        1800,
+        1206
+      ],
+      "sha256_rgb": "9b94a43d0312436dfdfaba52fa286c1db07a0f0767349bcb621ab5ac66c180f7",
+      "sha256_png": "222d3e2fcbda41906e04e919d86c7c7df95665df732d03b6680648b7deef2c7b"
+    },
+    {
+      "case_id": "case_006",
+      "file": "locators/case_006.png",
+      "level0_bounds": [
+        2429,
+        0,
+        36863,
+        34625
+      ],
+      "image_size": [
+        1790,
+        1800
+      ],
+      "sha256_rgb": "b29230954d54cd91c51689a851b24dc1243be7f6831320dd7161875606ad8a33",
+      "sha256_png": "dbec79396276ebafc5cb67a54701ae3dc0bc5730ef77ae5e93b2b6dac0180b84"
+    },
+    {
+      "case_id": "case_007",
+      "file": "locators/case_007.png",
+      "level0_bounds": [
+        44615,
+        982,
+        70150,
+        57525
+      ],
+      "image_size": [
+        813,
+        1800
+      ],
+      "sha256_rgb": "ce4a2bb894ea5bda5e216d24665f7e8f65171bbeb03466c63f1d43841f0efa14",
+      "sha256_png": "9d0e35b961f7b29fe59f3d34fc9ee8f48ec2a9ad2454da6b8e007d76244b4352"
+    },
+    {
+      "case_id": "case_008",
+      "file": "locators/case_008.png",
+      "level0_bounds": [
+        2239,
+        1733,
+        16917,
+        10040
+      ],
+      "image_size": [
+        1800,
+        1019
+      ],
+      "sha256_rgb": "3425e6ded64911c3bb515eaef32664b1ae95bd3d515c0be9faf39ba417451a51",
+      "sha256_png": "e7e5b4e333a5108681e989c9adc4252712cba0094a5dc4a527f5443ee414289e"
+    },
+    {
+      "case_id": "case_009",
+      "file": "locators/case_009.png",
+      "level0_bounds": [
+        103390,
+        848,
+        120622,
+        14909
+      ],
+      "image_size": [
+        1800,
+        1469
+      ],
+      "sha256_rgb": "c14a43ed71b2e3a68000bd78e5339c9512ddfe8aff1cb9f32c4e16e47facf546",
+      "sha256_png": "55659272b1c187cc880d2cc64b41c581d757b9babd813dedd934718bee2eb27a"
+    },
+    {
+      "case_id": "case_010",
+      "file": "locators/case_010.png",
+      "level0_bounds": [
+        34644,
+        713,
+        101181,
+        47029
+      ],
+      "image_size": [
+        1800,
+        1253
+      ],
+      "sha256_rgb": "224704390f91d0d18043a6892e20250b67520e951f46ee297e246a49ae9c1449",
+      "sha256_png": "10c12ff2281bb75c808fa1b403a4e8507812ead9b61a847ce4e261aa39286693"
+    },
+    {
+      "case_id": "case_011",
+      "file": "locators/case_011.png",
+      "level0_bounds": [
+        6957,
+        26360,
+        65759,
+        70586
+      ],
+      "image_size": [
+        1800,
+        1354
+      ],
+      "sha256_rgb": "52e74a557acaf53104be295ff82bb2436676c8938d07ff65b58fa0dbe0a4e567",
+      "sha256_png": "7874934fd4f103ca1e65ae2211cbb8e39e8dc01e638dc1fc7e8de081e227948a"
+    },
+    {
+      "case_id": "case_012",
+      "file": "locators/case_012.png",
+      "level0_bounds": [
+        2404,
+        1232,
+        26797,
+        23900
+      ],
+      "image_size": [
+        1800,
+        1673
+      ],
+      "sha256_rgb": "d2358118aeedfc6bd349efa5ff6c41eb540149e7ba35ba4e833323c9e92d853d",
+      "sha256_png": "42df119ec854c71502c293a5313e0cc99c76d4bdc0725647f6e45d459efafda5"
+    },
+    {
+      "case_id": "case_013",
+      "file": "locators/case_013.png",
+      "level0_bounds": [
+        2224,
+        1506,
+        18906,
+        19397
+      ],
+      "image_size": [
+        1678,
+        1800
+      ],
+      "sha256_rgb": "60d23dd21851ed3533474bd5e760acfe3d677d64e468790f61cc48eed2cce60b",
+      "sha256_png": "994b6d271fbf9ad2fe2fbb6f3af832ec3a71e1029c08326457c81fee06fa84b0"
+    },
+    {
+      "case_id": "case_014",
+      "file": "locators/case_014.png",
+      "level0_bounds": [
+        3222,
+        2343,
+        71977,
+        63711
+      ],
+      "image_size": [
+        1800,
+        1607
+      ],
+      "sha256_rgb": "92f8baf84b4d0c3f98aa7d51cef9ce6a252d7afff6e424c4d21e5125de49617e",
+      "sha256_png": "85e0f3a023aea168c044fec78dd6d25c1fb2a9a7464fc7322390a50de1be1ce7"
+    },
+    {
+      "case_id": "case_015",
+      "file": "locators/case_015.png",
+      "level0_bounds": [
+        324,
+        2666,
+        22154,
+        17780
+      ],
+      "image_size": [
+        1800,
+        1246
+      ],
+      "sha256_rgb": "fe5a17d79a9bb7fd855912c1e604b9eb1af0674137c6c7984fecc24d7de56c33",
+      "sha256_png": "9c52e8c743f36e537c08d99d29dd7836331adb37dc71e86b40e894c17fd19e01"
+    },
+    {
+      "case_id": "case_016",
+      "file": "locators/case_016.png",
+      "level0_bounds": [
+        3137,
+        1286,
+        29233,
+        21699
+      ],
+      "image_size": [
+        1800,
+        1408
+      ],
+      "sha256_rgb": "336674fa9866870f0264b027b599682d2885267d9b5143e60c79661dfd6571e2",
+      "sha256_png": "449354b737cce9fd770022144b3ed1c252739ca6bd8278d845472d1f85055302"
+    },
+    {
+      "case_id": "case_017",
+      "file": "locators/case_017.png",
+      "level0_bounds": [
+        1521,
+        4982,
+        41993,
+        24068
+      ],
+      "image_size": [
+        1800,
+        849
+      ],
+      "sha256_rgb": "1a47ee362550a664165f67eed39ff47d2d15c8b5c2d274c650e74c75fdaca494",
+      "sha256_png": "90a6ab0ffa63dda414eec1d55bfa07258922c45acb04bf4953e853669868e35b"
+    },
+    {
+      "case_id": "case_018",
+      "file": "locators/case_018.png",
+      "level0_bounds": [
+        4642,
+        1610,
+        94726,
+        94726
+      ],
+      "image_size": [
+        1741,
+        1800
+      ],
+      "sha256_rgb": "337ddbc671eb5ce3e02c735949edece4f2c0a65c779610e111d5c8910e47d617",
+      "sha256_png": "f8df8067dec3fa7346b9947e48d74c1a5ede8a5eda54109825bfa6e00336a72a"
+    },
+    {
+      "case_id": "case_019",
+      "file": "locators/case_019.png",
+      "level0_bounds": [
+        63018,
+        38234,
+        113132,
+        70364
+      ],
+      "image_size": [
+        1800,
+        1154
+      ],
+      "sha256_rgb": "395990b92d78f043ed22632118bb8537687f361486422cfe7b1205beeb0ac43f",
+      "sha256_png": "7c0a97c3aadb596b5cdef125eeaf97d0fea16445ebdfe8eba8152614209b6f11"
+    },
+    {
+      "case_id": "case_020",
+      "file": "locators/case_020.png",
+      "level0_bounds": [
+        1895,
+        1374,
+        11108,
+        25357
+      ],
+      "image_size": [
+        691,
+        1800
+      ],
+      "sha256_rgb": "6d1bcb7eee28cde0924aba4bedc6b58d628418b590ef0bbadb5e9165c0e1c9a8",
+      "sha256_png": "32f6e726b429123fba7242565edd2bedbef376be5d49221419427c6a805c7194"
+    },
+    {
+      "case_id": "case_021",
+      "file": "locators/case_021.png",
+      "level0_bounds": [
+        49762,
+        41577,
+        81951,
+        66253
+      ],
+      "image_size": [
+        1800,
+        1380
+      ],
+      "sha256_rgb": "c374bb56e387077657d5b889fc15d163075485aa776104d7681394cd50ae4147",
+      "sha256_png": "42a70b8993d6b6b5ac4fd07674cbca03ce4ae275899064c825dae6961177d029"
+    },
+    {
+      "case_id": "case_022",
+      "file": "locators/case_022.png",
+      "level0_bounds": [
+        23208,
+        1971,
+        87724,
+        70150
+      ],
+      "image_size": [
+        1703,
+        1800
+      ],
+      "sha256_rgb": "0f2ac626754d10b57a8444cb1f0fb9c79edd1c7df6c9a4c1181aad73c12c7191",
+      "sha256_png": "f36dce1ddda169946818bce4e14b1e88cd017f3776f74d3e580bc1edd7af4bc6"
+    },
+    {
+      "case_id": "case_023",
+      "file": "locators/case_023.png",
+      "level0_bounds": [
+        32860,
+        1434,
+        48772,
+        30014
+      ],
+      "image_size": [
+        1002,
+        1800
+      ],
+      "sha256_rgb": "3875536c78c45a6407f71d0ddf8c0a2a0b77665f423dad821342a6af0f116a1b",
+      "sha256_png": "a140c45b936a15ae094cfda86037108b9d6a498855d9c4246da12f834021d70c"
+    },
+    {
+      "case_id": "case_024",
+      "file": "locators/case_024.png",
+      "level0_bounds": [
+        113167,
+        0,
+        131590,
+        11715
+      ],
+      "image_size": [
+        1800,
+        1145
+      ],
+      "sha256_rgb": "a0c97800e6b8eb33617c2b43841a989ea21d3078b07f25689ce47ffe6f2e0084",
+      "sha256_png": "f7ad9cc949478655eda1fb7cdb0f7d693b296855e4ae0b8311a989d8cb722d05"
+    }
+  ]
+}

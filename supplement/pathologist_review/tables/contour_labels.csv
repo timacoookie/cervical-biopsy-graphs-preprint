@@ -1,0 +1,54 @@
+﻿case_id,contour_id,reference_class,contour_label_en,contour_label_ru
+case_001,C1,high grade,Disrupted stratification and cellular atypia,"Нарушение стратификации, атипия клеточная"
+case_001,C2,high grade,Suspicious for stromal invasion,подозрение на стромальную инвазию
+case_002,C1,normal/inflammation,Hyperreactivity of the basal and parabasal layers,парабазально-базальная гиперреактивность
+case_003,C1,malignant,Suspicious for squamous cell carcinoma,подозрение на плоскоклеточную карциному
+case_003,C2,malignant,Suspicious for squamous cell carcinoma,подозрение на плоскоклеточную карциному
+case_004,C1,high grade,"Cellular atypia, nuclear pleomorphism and disrupted stratification","клеточная атипия, полиморфизм ядер, нарушение стратификации"
+case_004,C2,high grade,HSIL,hsil
+case_005,C1,high grade,Suspicious for squamous cell carcinoma. Nuclear pleomorphism and cellular atypia.,"подозрение на плоскоклеточную карциному, ядерный полиморфизм с клеточной атипией"
+case_005,C2,high grade,"An area of HSIL with reactive stromal changes, suspicious for stromal invasion",участок hsil с реактивными изменениями в строме и подозрением на стромальную инвазию
+case_005,C3,high grade,Disrupted stratification and reactive stromal changes. Suspicious for squamous cell carcinoma in situ.,"нарушение стратификации, реактивные изменения в строме, подозрение на плоскоклеточную карциному in situ"
+case_005,C4,high grade,"Disrupted stratification, dystrophic leukoplakia and indirect signs of HPV infection and squamous cell carcinoma in situ","нарушение стратификации, дистрофическая лейкоплакия, косвенные признаки ВПЧ и плоскоклеточной карциномы in situ"
+case_005,C5,high grade,Disrupted stratification and severe dysplasia. Suspicious for stromal invasion.,"нарушение стратификации, тяжелая дисплазия, подозрение на стромальную инвазию"
+case_006,C1,low grade,Disrupted stratification involving no more than one-third of the epithelium. Indirect signs of HPV infection. Chronic cervicitis.,"нарушение стратификации не более одной трети, косвенные признаки поражения ВПЧ. хронический цервицит"
+case_006,C2,low grade,Disrupted stratification involving no more than one-third of the epithelium. Indirect signs of HPV infection. Chronic cervicitis.,"нарушение стратификации не более одной трети, косвенные признаки поражения ВПЧ. хронический цервицит"
+case_007,C1,high grade,"HSIL with disrupted stratification, cellular pleomorphism and nuclear atypia","hsil, нарушение стратификации, клеточный полиморфизм и ядерная атипия "
+case_007,C2,high grade,"HSIL with disrupted stratification, cellular pleomorphism and nuclear atypia","hsil, нарушение стратификации, клеточный полиморфизм и ядерная атипия "
+case_008,C1,low grade,Suspicious for dysplasia (LSIL),подозрение на дисплазию (lsil)
+case_008,C2,low grade,Suspicious for LSIL,подозрение на lsil
+case_009,C1,normal/inflammation,A focus of dystrophic leukoplakia,фокус дистрофической лейкоплакии
+case_009,C2,normal/inflammation,Degenerative changes,дистрофические изменения
+case_010,C1,normal/inflammation,Degenerative changes in the surface epithelium,дистрофические изменения в покровном эпителии
+case_010,C2,normal/inflammation,Reactive changes in the surface epithelium,реактивные изменения в покровном эпителии
+case_011,C1,malignant,"Carcinoma in situ, suspicious for stromal invasion",рак in situ с подозрением на стромальную инвазию
+case_011,C2,malignant,"HSIL, suspicious for invasion",hsil с подозрением на инвазию 
+case_012,C1,high grade,A focus of dysplasia,фокус дисплазии
+case_012,C2,high grade,"A focus of dysplasia, suspicious for HSIL","фокус дисплазии, подозрение на hsil"
+case_013,C1,low grade,A focus suspicious for LSIL,фокус с подозрением на lsil
+case_013,C2,low grade,Healing glandular ectopy (cervical pseudoerosion),заживающая железистая псевдоэрозия
+case_014,C1,malignant,Squamous cell carcinoma,плоскоклеточная карцинома
+case_014,C2,malignant,Squamous cell carcinoma,плоскоклеточная карцинома
+case_015,C1,low grade,"Disrupted stratification involving no more than one-third of the epithelium, dystrophic leukoplakia and indirect signs of HPV infection","нарушение стратификации не более одной трети, дистрофическая лейкоплакия, косвенные признаки поражения впч"
+case_015,C2,low grade,Parakeratosis and cellular pleomorphism,"паракератоз, клеточный полиморфизм"
+case_015,C3,low grade,"Disrupted stratification, cellular pleomorphism and nuclear atypia","нарушение стратификации, клеточный полиморфизм с ядерной атипией"
+case_016,C1,malignant,Squamous cell carcinoma,плоскоклеточная карцинома
+case_017,C1,high grade,Cellular pleomorphism and nuclear atypia,"клеточный полиморфизм, ядерная атипия"
+case_017,C2,high grade,"HSIL, suspicious for carcinoma in situ",hsil сподозрением на рак in situ
+case_017,C3,high grade,HSIL with cellular atypia and nuclear pleomorphism,"hsil, клеточная атипия, ядерный полиморфизм"
+case_018,C1,malignant,Marked cellular pleomorphism with nuclear atypia,выраженный клеточный полиморфизм с ядерной атипией
+case_018,C2,malignant,Marked cellular pleomorphism with nuclear atypia and areas of necrosis,выраженный клеточный полиморфизм с ядерной атипией и участками некроза
+case_018,C3,malignant,Marked cellular pleomorphism with nuclear atypia,выраженный клеточный полиморфизм с ядерной атипией
+case_019,C1,normal/inflammation,Fragment of surface epithelium with degenerative changes. No underlying tissue is present.,фрагмент покровного эпителия без подлежащих тканей с дистрофическими изменениями
+case_019,C2,normal/inflammation,Fragment of surface epithelium with degenerative changes. No underlying tissue is present.,фрагмент покровного эпителия без подлежащих тканей с дистрофическими изменениями
+case_019,C3,normal/inflammation,Fragment of surface epithelium with degenerative changes. No underlying tissue is present.,фрагмент покровного эпителия без подлежащих тканей с дистрофическими изменениями
+case_020,C1,normal/inflammation,Hyperplasia of the basal and parabasal layers,Парабазально-базальная гиперплазия
+case_020,C2,normal/inflammation,No atypia,Отсутствие атипии
+case_020,C3,normal/inflammation,,
+case_021,C1,low grade,LSIL and dystrophic leukoplakia. HPV infection is suspected.,"lsil, дистрофическая лейкоплакия, подозрение на ВПЧ"
+case_022,C1,malignant,Squamous cell carcinoma,плоскоклеточная карцинома
+case_022,C2,malignant,Squamous cell carcinoma,плоскоклеточная карцинома
+case_022,C3,malignant,Squamous cell carcinoma,плоскоклеточная карцинома
+case_023,C1,normal/inflammation,Fibrous polyp of the endocervical canal,фиброзный полип цервикального канала
+case_024,C1,low grade,Indirect signs of HPV infection. LSIL in a background of chronic cervicitis.,"косвенные признаки поражения ВПЧ, lsil на фоне хронического цервицита"
+case_024,C2,low grade,Indirect signs of HPV infection. LSIL in a background of chronic cervicitis.,"косвенные признаки поражения ВПЧ, lsil на фоне хронического цервицита"

@@ -1,0 +1,7 @@
+model,n_slides,n_defined_individual_contours,n_defined_contours_touched_by_top10,mean_slide_attention_mass_in_roi_pct,mean_slide_uniform_patch_mass_in_roi_pct,mean_slide_covered_roi_area_in_top10_pct
+phikon/M1/seed-20260426,24,52,44,16.95433,10.30489,24.64154
+phikon/M4-GINE-L0.3/seed-20260426,24,52,45,17.05358,10.30489,24.67518
+phikon/M4-TC-L0.3/seed-20260426,24,52,45,16.96945,10.30489,24.92191
+uni/M1/seed-20260426,24,52,45,18.50862,10.30489,28.74357
+uni/M4-GINE-L0.3/seed-20260426,24,52,46,18.42387,10.30489,28.71745
+uni/M4-TC-L0.3/seed-20260426,24,52,45,18.49433,10.30489,28.78429

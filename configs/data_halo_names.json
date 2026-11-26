@@ -1,0 +1,542 @@
+[
+  {
+    "name_id": "0b96132714c564f5055cf02e0a422e2829c89178ee7042417e14ea880e5266a8",
+    "analysis_region_exact": " NORMAL",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "012fe6a1682d0519bf00eac3d066343dc63a6c7b69c0a03f81ff3d53ab4a8b5e",
+    "analysis_region_exact": "High Grade",
+    "canonical_category": "high_grade",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "e31e3843d98d22eadc11b795f0ab8e5ff3cc267b23a84f2c087e5fcfcc2f78e4",
+    "analysis_region_exact": "High grade",
+    "canonical_category": "high_grade",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "30b787756a9fb73956d825cb6c11a253d1f06a5c3709377dfcec386f2f998ad6",
+    "analysis_region_exact": "Low Grade",
+    "canonical_category": "low_grade",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "0cb1fd16273d1b570cbb3ba425e4d78344be9d20afa808462084b90f4628eb7b",
+    "analysis_region_exact": "Low grade",
+    "canonical_category": "low_grade",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "0df1fd24539de757eb7c28bb8f4ba69850ccba6c56eaa8be7d35f87f0f6b5150",
+    "analysis_region_exact": "Malignant",
+    "canonical_category": "malignant",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "6c4ed6dd5fb08f76827371b3824c4dcf9378f8bfa40549af542b15c02bf73294",
+    "analysis_region_exact": "N ORMAL",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_TYPO"
+  },
+  {
+    "name_id": "70ad132b75e1853056c2050304ad0daf00df67e2840b4cc3a550ffdc95e40adf",
+    "analysis_region_exact": "N0RMAL",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_TYPO"
+  },
+  {
+    "name_id": "27134afb57a4aa246fbadbf0313a342612dc892b5f4dbcc7019034787bf3dd80",
+    "analysis_region_exact": "NBORMAL",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_TYPO"
+  },
+  {
+    "name_id": "eeddf05d1d2f42943a17b43c808003e274e3dc1e5589a3735714c0303af9f99d",
+    "analysis_region_exact": "NOIRMAL",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_TYPO"
+  },
+  {
+    "name_id": "a8297265514b5ffd98a6317dc32bf6fbf00032834400f6cdb5b4d9aa8a08af8c",
+    "analysis_region_exact": "NORAML",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_TYPO"
+  },
+  {
+    "name_id": "e60ed43e73748ec9847725aa5928a434cc5de93915bcf46f8e91d438ea16a383",
+    "analysis_region_exact": "NORM AL",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_TYPO"
+  },
+  {
+    "name_id": "4d4fde5c29d1bf68985163e5dfc67762417436f3865bf56c96f5768f40d551c7",
+    "analysis_region_exact": "NORMA",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_TYPO"
+  },
+  {
+    "name_id": "4b245a2d8d27953180182a5e1f8f720a903b19e0c588b21deedd7da963ad775b",
+    "analysis_region_exact": "NORMA;L",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_TYPO"
+  },
+  {
+    "name_id": "5e7a1c4cc73d750e2db6584f9302151ef13ded93196d1041633b218a1c91d8b6",
+    "analysis_region_exact": "NORMAL",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "3a114edf5634bedfe85aedd02758198bc78528a18e08ed517b26cb2be4c2a045",
+    "analysis_region_exact": "NORMAL ",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "4dc7286c3768c490477164f637f7fd2eb4fa7704a99fd8e10b393718b8d074cd",
+    "analysis_region_exact": "NORMNAL",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_TYPO"
+  },
+  {
+    "name_id": "cda718a8a54dfc540c20e8d737dab53d3d4abf0f7cb2e9af92ce487fbdebdabd",
+    "analysis_region_exact": "NORNAL",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_TYPO"
+  },
+  {
+    "name_id": "863603b1fc1a3595712797aea6a1f2f7b25f4eafd800f9be6c3f99c74ceb1ae5",
+    "analysis_region_exact": "Normal",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "72963fed9fcf16a5a6ec940f4a83887e08b7befa34115c063f3cf01b8f9de480",
+    "analysis_region_exact": "Tile 1",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "e55dd61b79fe6a421f1e5c8de05193b1fe7f0695f2655d1ba4c75b3b7048361e",
+    "analysis_region_exact": "Tile 10",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "4977234cab58f69e25b3256683f3702c21ada7588030acb41e7a1375a618432b",
+    "analysis_region_exact": "Tile 11",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "e5e42cb2cebf3da80cc059582ee077346a7a116c650a47a7ad5c1018b9f6f18e",
+    "analysis_region_exact": "Tile 12",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "9b70fce9e29ef67948bd69d5d8274f442c708779b737925a1b404adda30c1133",
+    "analysis_region_exact": "Tile 13",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "30323e583b1c2c1b96cb10c45c5c563f99df2793d815c1e345a7838bff70e726",
+    "analysis_region_exact": "Tile 14",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "3a63538b8c06b8108de003f4ba531f0891890b3b94a77b2eb8c5fe880fd78225",
+    "analysis_region_exact": "Tile 15",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "2c371fdc6f5374d4ff7c0ae82c11ff588f9d7ab4cb5c440b44c5b5e6c20efc77",
+    "analysis_region_exact": "Tile 16",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "b3cbb076a5a834a20b5caa489f04856fe1b6f2e8cd82fa48310c1e4365f9dba7",
+    "analysis_region_exact": "Tile 17",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "b65c281e902ad3744c492bc8db3e7546c96bf69764ce84bd1bc7a6179a9ee35a",
+    "analysis_region_exact": "Tile 18",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "98012245c626cd252bb6333e530db0381beb306ba71ccc70f94269673aa3f0ea",
+    "analysis_region_exact": "Tile 19",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "035e804146dbd5e9e1ec6d6e23e816eb496db5a3b7c8eb9fcf18a6eb31ea61a7",
+    "analysis_region_exact": "Tile 2",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "39a3132e83b3f9e6df4554b911c33468bda802f6511640093134fe2c4ecdeb89",
+    "analysis_region_exact": "Tile 20",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "1da88b5855b2acada29da09eddba614cd4646b381622fd4513a2e21ee75d31ac",
+    "analysis_region_exact": "Tile 21",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "74a8fd0661f5f16ed7fb7bf1dbfedcf526efb8ec8387a79190d6444239031334",
+    "analysis_region_exact": "Tile 22",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "56b18af59a9985159fd7e6894041baa58246f5e847a786eaba7f1bbcb434afe0",
+    "analysis_region_exact": "Tile 23",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "159caf06249084ef91a5706b40e4481090415b0d28f88a4b8fc1c7bf49d095ad",
+    "analysis_region_exact": "Tile 24",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "b3101ae95d8357914670ffdb18027a032bfe9b325e7d0bfc2d4da9318ebe2e4f",
+    "analysis_region_exact": "Tile 25",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "432fe537bdeb3635ac663b07295ccb849961b571ed0d3f82a5ecf5d783128563",
+    "analysis_region_exact": "Tile 26",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "f05a7436d202204b5cd62f2841cdb77d518730f8d33e61da6d1d44c65865675e",
+    "analysis_region_exact": "Tile 27",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "be25fcb1c56dab13b18be6924084a73c4914c6e9820698f048ffbdcc0cf23f38",
+    "analysis_region_exact": "Tile 28",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "024c433f2fedf52b2dd4b5956a4bc04c7255c1686a3982a837062077884280d1",
+    "analysis_region_exact": "Tile 29",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "3ed32ca7ba90ed85c266f4a33fd7249bb0f0feee16ea1fae71a398dca8b76bb7",
+    "analysis_region_exact": "Tile 3",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "af0dc1ed97a17eab3c4324f2e8c46d2d60097b0203b5b6d0447bd74e25b2d26d",
+    "analysis_region_exact": "Tile 30",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "4329f9e96982fb7bcd57801e21774f696fd688072bd9d1c1082a471bc6913f3e",
+    "analysis_region_exact": "Tile 31",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "31a2b96b3d2ad8d9c9a4ea21a954349aed152f70c7ba7b52fa9e5da5a983290e",
+    "analysis_region_exact": "Tile 32",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "7b0079b6b8785c68fa0a280e40e43e06b695afa3581cf22bc32de86e87c1b507",
+    "analysis_region_exact": "Tile 33",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "f776ccd5ad54eb86784b6c99575bdbee846fab1aab53efe34d7de5e9785b322c",
+    "analysis_region_exact": "Tile 34",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "13f5906e7aab3ba00e62a3e005bf0f5d716778c6ca5f5299c2da7992c6f7d934",
+    "analysis_region_exact": "Tile 35",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "d6dd63e887ad9fa2f93dabb96e4065ce13c4b9cd6881949358540779b6942a73",
+    "analysis_region_exact": "Tile 36",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "b735d9fed498bfd7f9e86ddcde5218b5177209b3646491ec50aa3edcbfc60325",
+    "analysis_region_exact": "Tile 37",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "b413f889bc631bcfed35cce6440e7fb8f644d1ed54f3383989c620b460031e02",
+    "analysis_region_exact": "Tile 38",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "1806e30093f5736e9fa03893f171a8d1cba12e53c226834bdba366bd03375ffb",
+    "analysis_region_exact": "Tile 39",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "847e99dcaeba232ac980c46c37b5f88e072370ef147c386e5bb0cc551bd5b2ca",
+    "analysis_region_exact": "Tile 4",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "53538f9481620db53c6a11c52ea53e0f596ec887ab0f1e0db1d59871a630245d",
+    "analysis_region_exact": "Tile 40",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "46f063ce7908a2a2e95c1868f9c7340ee04e62b63af5a38264247b0267708757",
+    "analysis_region_exact": "Tile 41",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "c49fc38322dcbdcbb018f0f7dfbe750ecf86f982c79934c1a44d5d563a4e9d41",
+    "analysis_region_exact": "Tile 42",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "9a38b13ccfac007792ea7208084a633a9bdfd6b1ed58d9995d07919c20b23a69",
+    "analysis_region_exact": "Tile 43",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "7aad8a8e154a43df28277a2adf6b280827d8d074b38fab60d6a547587765fa9e",
+    "analysis_region_exact": "Tile 44",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "1e8f91a6c661428d38b284f3d11ac871cf00e0e9e5b60cb00da407b647751c7c",
+    "analysis_region_exact": "Tile 45",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "40ba574d23e9cbc4e8ee984e6fea3d59b82bee226340a17d4c2a86601752849e",
+    "analysis_region_exact": "Tile 46",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "fc6fd3c3ca3ff3e3cf3d20c7511fc3e96f6e532c366e6bb8b547f0fbc69b1a6b",
+    "analysis_region_exact": "Tile 47",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "4c8e12a73ed564a9afef75cd6ee43194a68287ba79e7a6c99903670b57dc1c06",
+    "analysis_region_exact": "Tile 48",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "5ec35a32a3d7385eee7a716cae23e97a3fe7849fd9d1cb7335ad88388691ef9f",
+    "analysis_region_exact": "Tile 49",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "3bcf9b90cd094309692372d713d308bd7eb7febe996ec4045cb3f0d644fc1c96",
+    "analysis_region_exact": "Tile 5",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "7f324983b186ca678e277fd3b090bfb2824ec0c432cb32e90da4d726c52fbc34",
+    "analysis_region_exact": "Tile 50",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "19db24b623a5e954c9a8f2104fe6d6722fec41954ed59f4df9e1f357262ce9c7",
+    "analysis_region_exact": "Tile 51",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "bdc7f63dc2f2e944a969e89bc778b2977e5d39faa015c655ff570c3617ae3772",
+    "analysis_region_exact": "Tile 52",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "97264dd4ea49cdebc7e73f795b187f3403d5f57171e1b5c57ada0d49aa299b9b",
+    "analysis_region_exact": "Tile 53",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "1102a2083b6238b7cfc9296918701fb1df12580f2f8ca3508f2edaeb23802aeb",
+    "analysis_region_exact": "Tile 54",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "615f233b5464f41f384f564deed6f7de0d2f223de1aa7236ecfb0c373c232497",
+    "analysis_region_exact": "Tile 55",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "978213f3b63bf6588848ab5e6ebfc12bfe402399eb8ff87e47aa3269311bca86",
+    "analysis_region_exact": "Tile 56",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "ea869e02a5649c3a895428fbc860de46fd8dccac57d5eea07821a36264cc37ef",
+    "analysis_region_exact": "Tile 57",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "1c4d50ca85d31564f2b5b940870a687bd4703ec250551b5da72268850bb3af36",
+    "analysis_region_exact": "Tile 58",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "bfe3e50efcc50b7e24f19bd336f0be1276ab5f4512b2d42459e9395b1f2249c8",
+    "analysis_region_exact": "Tile 59",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "855d0d84d557489a1acda08311efc228bedce248c4c98c9415522b65da74e9c0",
+    "analysis_region_exact": "Tile 6",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "76b6bf8178f4f3b3f076615f0899ffaaeeeba209bc4cabb2fbdcdbf5ef1711f8",
+    "analysis_region_exact": "Tile 60",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "4ad9eaaa5c2ac8b9c52cebe0a4a5a2d5eaca396c31a7d5f7c7371d49176dab20",
+    "analysis_region_exact": "Tile 61",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "14f61d417e389e18343f1f3a2459f0f8dd824c17f0adb64ec170e4a50a7be117",
+    "analysis_region_exact": "Tile 62",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "e8e1c64902108bc8f46efdba2b53b0714450213a440778467f11a1ed23a24ee4",
+    "analysis_region_exact": "Tile 63",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "883e037059a6c44619bc77a53da0398872b3ffd83e98abdc45c2cb5f0fd4995b",
+    "analysis_region_exact": "Tile 64",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "790f1c4535a628533e3e6901fca2bc0782dcd3c6885805363a83667330538403",
+    "analysis_region_exact": "Tile 65",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "8ec0e0a8f452c90bad0eda747ffd7513deabf0a4439e6998eb3558a7cefae312",
+    "analysis_region_exact": "Tile 66",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "3801abf81c0084108ac5aa08956ccb2e09fafda6ec942213945bb42a7de1ba40",
+    "analysis_region_exact": "Tile 7",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "4883be97f753dfadf1bb42ceb168affdccd13a0249461eb58813d72f86d97569",
+    "analysis_region_exact": "Tile 8",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "24ba16ec56ad1d33a2897e1c5a2a33a782e4c0e7330bd34dbb516e1801afce61",
+    "analysis_region_exact": "Tile 9",
+    "canonical_category": null,
+    "decision": "CONTEXT_DEPENDENT"
+  },
+  {
+    "name_id": "b8aadd82b68716f99f439e88e12a430905b6fb3e216eb1cfcda132a6c3bac483",
+    "analysis_region_exact": "high grade",
+    "canonical_category": "high_grade",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "9891e9f5060f67fe16d7b61115ac6c9dfb13ab4a1f459ca5920a2281938e3280",
+    "analysis_region_exact": "low grade",
+    "canonical_category": "low_grade",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "5d25255a8907cc3eec1033417113226e3982dd5e49784e3a4122976e148c0251",
+    "analysis_region_exact": "malignant",
+    "canonical_category": "malignant",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "82fbb169e798324839513347c048ecc9c91a6574588e1760f13d6b9650c328bf",
+    "analysis_region_exact": "normal",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_ALIAS"
+  },
+  {
+    "name_id": "48e34848fc1194a534233ac3e21734c73bb324b4940652b0f67fec312ecef0b5",
+    "analysis_region_exact": "normal/inflammation",
+    "canonical_category": "normal_inflammation",
+    "decision": "APPROVED_ALIAS"
+  }
+]

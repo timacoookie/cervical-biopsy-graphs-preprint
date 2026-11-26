@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this code or the reported results, please cite the study manuscript."
+title: "Code and result tables for nuclear graph supervision in cervical biopsy classification"
+authors:
+  - family-names: Timchenko
+    given-names: Albina
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Timchenko
+      given-names: Albina
+  title: "Nuclear graph supervision for H&E representation learning and whole-slide classification of cervical biopsies"
+  year: 2026
+  month: 11

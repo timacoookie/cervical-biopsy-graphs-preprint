@@ -1,0 +1,1330 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "case_id": "case_001",
+      "contour_id": "C1",
+      "file": "contours/case_001/C1.png",
+      "level0_bounds": [
+        17942,
+        4544,
+        21232,
+        7013
+      ],
+      "slide_level0_size": [
+        39174,
+        24838
+      ],
+      "image_size": [
+        1600,
+        1201
+      ],
+      "sha256_rgb": "34b7c124e5b2c3d652b1e6b9d014a2bdecbd97276c12804ed3483a8c8e269795",
+      "sha256_png": "febbae46959dadb8160d1bac4cd233104f22aa57c98edee636ace2e16037d7ce",
+      "mpp_x": 0.5140625,
+      "mpp_y": 0.513946711074105,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_001",
+      "contour_id": "C2",
+      "file": "contours/case_001/C2.png",
+      "level0_bounds": [
+        28950,
+        7209,
+        32867,
+        10147
+      ],
+      "slide_level0_size": [
+        39174,
+        24838
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "1ae4b90707d7219df2ba9a6b28bfd0d109ddeea53f0d7ef8659b981487c75be1",
+      "sha256_png": "9ac46064f578f9ddafff7747b024d79011b0548d00918f1851c2d9815289f488",
+      "mpp_x": 0.61203125,
+      "mpp_y": 0.6120833333333333,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_002",
+      "contour_id": "C1",
+      "file": "contours/case_002/C1.png",
+      "level0_bounds": [
+        107003,
+        25144,
+        113473,
+        29998
+      ],
+      "slide_level0_size": [
+        124422,
+        40454
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "263a38384c60080398ee78d2c591df1ffa6638b19439c4d9429c2b0e9e1498d6",
+      "sha256_png": "bb9f34594cb7c06ce5fed46a01b7fae1090b3e65903e8fc20ec29a391a0226e1",
+      "mpp_x": 1.0109375,
+      "mpp_y": 1.01125,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_003",
+      "contour_id": "C1",
+      "file": "contours/case_003/C1.png",
+      "level0_bounds": [
+        112940,
+        10707,
+        117640,
+        14232
+      ],
+      "slide_level0_size": [
+        130566,
+        58886
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "d35a279cad4d89e31dadc623fa8f01458bc578bf248caa66b01ed5fab865eea3",
+      "sha256_png": "c74d0ac88831f15fc01206a696c0a43c95dc2f8023d2f3817cff6d965917f3a7",
+      "mpp_x": 0.734375,
+      "mpp_y": 0.734375,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_003",
+      "contour_id": "C2",
+      "file": "contours/case_003/C2.png",
+      "level0_bounds": [
+        114898,
+        12926,
+        121165,
+        17627
+      ],
+      "slide_level0_size": [
+        130566,
+        58886
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "c8991bf24de2fb8f4bf0a61b7f6a9042373548211f582cfdad34f2bb983d7b02",
+      "sha256_png": "a384fff7c6e840704ab4dcb38d916ca93dfd6f6f3b7a36fac262b67856412e0f",
+      "mpp_x": 0.97921875,
+      "mpp_y": 0.979375,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_004",
+      "contour_id": "C2",
+      "file": "contours/case_004/C2.png",
+      "level0_bounds": [
+        11915,
+        2971,
+        19160,
+        8403
+      ],
+      "slide_level0_size": [
+        24198,
+        28294
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "c709d7907ace8e7f8cbfe5044b82808638ea38a642c4f9082a19b8b8e9650dde",
+      "sha256_png": "2f82fc9323ec398fa856b1ab571596989e6ab6a866c09c0b0d677fc62257b921",
+      "mpp_x": 1.13203125,
+      "mpp_y": 1.1316666666666666,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_004",
+      "contour_id": "C1",
+      "file": "contours/case_004/C1.png",
+      "level0_bounds": [
+        2830,
+        6508,
+        19019,
+        18646
+      ],
+      "slide_level0_size": [
+        24198,
+        28294
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "e4d4e9325e0f271171c7864547b652684cd9b2d861ad9d833535cbc92dab78db",
+      "sha256_png": "4edc99ea2d6b11ed140494565576097b9beea26b8c126ab83c871a871c144156",
+      "mpp_x": 2.52953125,
+      "mpp_y": 2.52875,
+      "source_level": 3,
+      "source_downsample": 8
+    },
+    {
+      "case_id": "case_005",
+      "contour_id": "C3",
+      "file": "contours/case_005/C3.png",
+      "level0_bounds": [
+        23991,
+        5728,
+        27454,
+        8324
+      ],
+      "slide_level0_size": [
+        41222,
+        29958
+      ],
+      "image_size": [
+        1600,
+        1199
+      ],
+      "sha256_rgb": "cedef36b16b19afe67410baae1b6c1e339aab6c33cb56a7c6ded1f4a52bdd080",
+      "sha256_png": "d7192f4738b3ef9e075142702802c28dae0992cb310681f4f1c33625435a5360",
+      "mpp_x": 0.54109375,
+      "mpp_y": 0.5412844036697247,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_005",
+      "contour_id": "C5",
+      "file": "contours/case_005/C5.png",
+      "level0_bounds": [
+        27701,
+        41,
+        40068,
+        9313
+      ],
+      "slide_level0_size": [
+        41222,
+        29958
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "2f31d968b83746992239b6bd3e5e47d8ce493ae20f34d7776d296faed9d52909",
+      "sha256_png": "95fead57525cb0d7acd54d7b5c232db87a061db1b188ac1e39e4fddbd419beb4",
+      "mpp_x": 1.93234375,
+      "mpp_y": 1.9316666666666666,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_005",
+      "contour_id": "C1",
+      "file": "contours/case_005/C1.png",
+      "level0_bounds": [
+        2968,
+        11085,
+        7255,
+        14299
+      ],
+      "slide_level0_size": [
+        41222,
+        29958
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "97a028d9031a5bedd696524277da36d9b4c22a1851bb98bea06ed67a033e924c",
+      "sha256_png": "1ab5d2a680c60443086aee80f48a487f24fc2561cb600c8e45c174a336158280",
+      "mpp_x": 0.66984375,
+      "mpp_y": 0.6695833333333333,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_005",
+      "contour_id": "C4",
+      "file": "contours/case_005/C4.png",
+      "level0_bounds": [
+        25929,
+        15989,
+        30875,
+        19697
+      ],
+      "slide_level0_size": [
+        41222,
+        29958
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "db1f55cfa1f4ff4dc192b98125ffe8812e15e92588ff6cee158e1251cde58b97",
+      "sha256_png": "e630859a75a65a4c40d485e985549b0919645429f83a6a084310e2615a347771",
+      "mpp_x": 0.7728125,
+      "mpp_y": 0.7725,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_005",
+      "contour_id": "C2",
+      "file": "contours/case_005/C2.png",
+      "level0_bounds": [
+        8327,
+        15700,
+        14593,
+        20398
+      ],
+      "slide_level0_size": [
+        41222,
+        29958
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "bc931ec020d6498be0b44687ebde5013f578897bbc9b3d9a5a3316e58f12b95e",
+      "sha256_png": "d83538d019ee7de0b5e8ab672ec6d81a327635bcdc335b9561e187cc63815a7a",
+      "mpp_x": 0.9790625,
+      "mpp_y": 0.97875,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_006",
+      "contour_id": "C1",
+      "file": "contours/case_006/C1.png",
+      "level0_bounds": [
+        7678,
+        0,
+        24915,
+        12926
+      ],
+      "slide_level0_size": [
+        39174,
+        38150
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "51c7b991ec720297f82efbe04d0b8b2d6671f40089b1223383925823d8117c9c",
+      "sha256_png": "2f8d4b08e1805ca66d60e416ecd2dd31e6f6f29819b2e6eefbd611ae8df88ade",
+      "mpp_x": 2.69328125,
+      "mpp_y": 2.6929166666666666,
+      "source_level": 3,
+      "source_downsample": 8
+    },
+    {
+      "case_id": "case_006",
+      "contour_id": "C2",
+      "file": "contours/case_006/C2.png",
+      "level0_bounds": [
+        22486,
+        17234,
+        33768,
+        25694
+      ],
+      "slide_level0_size": [
+        39174,
+        38150
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "d5cada3d068948eb41cac584f079f12b21a14625ef0c1f58a451a4248295678a",
+      "sha256_png": "54264b5a3c124d3813af2522c6798287b4e296e1cd649d7c60fad159baa87dc7",
+      "mpp_x": 1.7628125,
+      "mpp_y": 1.7625,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_007",
+      "contour_id": "C1",
+      "file": "contours/case_007/C1.png",
+      "level0_bounds": [
+        54436,
+        2876,
+        70150,
+        14662
+      ],
+      "slide_level0_size": [
+        70150,
+        59910
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "f660c7dc3db3f5b88c403992ff6ff39f383b5d8bc0c51a7e6bbc4fda72882f52",
+      "sha256_png": "876a102e996592291fc1f50fe065dbf87e7d010c8bba2bbe8bd84c0280805a7f",
+      "mpp_x": 2.4553125,
+      "mpp_y": 2.455416666666667,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_007",
+      "contour_id": "C2",
+      "file": "contours/case_007/C2.png",
+      "level0_bounds": [
+        49526,
+        21116,
+        58786,
+        28061
+      ],
+      "slide_level0_size": [
+        70150,
+        59910
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "5aa9096939feff369f33deb53f689814a5f6feb66edb77fb9da8f549745cd2ce",
+      "sha256_png": "00640673c48ee415ed032632c364be75699e2264deab06013f163d9ce62de626",
+      "mpp_x": 1.446875,
+      "mpp_y": 1.446875,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_008",
+      "contour_id": "C2",
+      "file": "contours/case_008/C2.png",
+      "level0_bounds": [
+        3882,
+        4279,
+        7637,
+        7096
+      ],
+      "slide_level0_size": [
+        18054,
+        13958
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "26a19c5452b571b52d48d412728a98288fcc3747cd6f83e9d28aeb95858bcd2f",
+      "sha256_png": "dd58067141bdcb4cc2a3837cefcce6fedd09a5450c9d62bbf00442a84ba115d1",
+      "mpp_x": 0.58671875,
+      "mpp_y": 0.586875,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_008",
+      "contour_id": "C1",
+      "file": "contours/case_008/C1.png",
+      "level0_bounds": [
+        9208,
+        2221,
+        16429,
+        7638
+      ],
+      "slide_level0_size": [
+        18054,
+        13958
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "713e3b862467fd5030c6a544d75d15eceacce597cbdbf00d7b3f8736203ee7ae",
+      "sha256_png": "3a9a3ebf4c2daee4f4514fa0f863bbd2ba3ec8d3b55dfdaeee8196479c3f93e9",
+      "mpp_x": 1.12828125,
+      "mpp_y": 1.1285416666666668,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_009",
+      "contour_id": "C2",
+      "file": "contours/case_009/C2.png",
+      "level0_bounds": [
+        105332,
+        9212,
+        110186,
+        12848
+      ],
+      "slide_level0_size": [
+        121350,
+        45574
+      ],
+      "image_size": [
+        1600,
+        1199
+      ],
+      "sha256_rgb": "84661048fe6ba075f2285e35f31754d1a3cb309a8248e70f5ae3ec0dfe33e9f6",
+      "sha256_png": "d068ea4087c2ff3a4227a54432606ebba6fe6ca42599b83045b545d78a7e0dee",
+      "mpp_x": 0.7584375,
+      "mpp_y": 0.7581317764804003,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_009",
+      "contour_id": "C1",
+      "file": "contours/case_009/C1.png",
+      "level0_bounds": [
+        113341,
+        8121,
+        117710,
+        11394
+      ],
+      "slide_level0_size": [
+        121350,
+        45574
+      ],
+      "image_size": [
+        1600,
+        1199
+      ],
+      "sha256_rgb": "2c2a5f23fbbac4fc402640fe4082e8c66b26e7e330a24b0f329899430267a76e",
+      "sha256_png": "0a6bd07128496b322ead55af63716ab60210cb1ea996fce88c6009bbdfd23be1",
+      "mpp_x": 0.68265625,
+      "mpp_y": 0.682443703085905,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_010",
+      "contour_id": "C1",
+      "file": "contours/case_010/C1.png",
+      "level0_bounds": [
+        43916,
+        16593,
+        50030,
+        21173
+      ],
+      "slide_level0_size": [
+        101894,
+        50694
+      ],
+      "image_size": [
+        1600,
+        1199
+      ],
+      "sha256_rgb": "c849806d9d1d65baf7d65e2442fc3aa1e3cb4b729ecbe055cdefb2ad0debc3b6",
+      "sha256_png": "6d3b2157f8313c6d000de65c2f262b0c09b99a16251b3e83d6b73ce18918e128",
+      "mpp_x": 0.9553125,
+      "mpp_y": 0.9549624687239366,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_010",
+      "contour_id": "C2",
+      "file": "contours/case_010/C2.png",
+      "level0_bounds": [
+        46566,
+        20970,
+        51049,
+        24329
+      ],
+      "slide_level0_size": [
+        101894,
+        50694
+      ],
+      "image_size": [
+        1600,
+        1199
+      ],
+      "sha256_rgb": "d461bbeab42ea0c5632df2417763ba0b4dac49e0cd0979b9a24e882c70489041",
+      "sha256_png": "ae491a29f597ab9d4b3b46569c3e5d674ff72a15f88f27cd30fd6ec8d621e3d9",
+      "mpp_x": 0.70046875,
+      "mpp_y": 0.7003753127606339,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_011",
+      "contour_id": "C1",
+      "file": "contours/case_011/C1.png",
+      "level0_bounds": [
+        8934,
+        38442,
+        17721,
+        45032
+      ],
+      "slide_level0_size": [
+        68102,
+        73222
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "39fb3c43b60c3c4a351cbb6d63a4c558d7bc1623b2f866bcc3503808d23aa003",
+      "sha256_png": "ed4ffb50b9847fada14b077cf3bd2b9a8806e4dcc778f4edc483930842a00e4f",
+      "mpp_x": 1.37296875,
+      "mpp_y": 1.3729166666666666,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_011",
+      "contour_id": "C2",
+      "file": "contours/case_011/C2.png",
+      "level0_bounds": [
+        34271,
+        49718,
+        42472,
+        55868
+      ],
+      "slide_level0_size": [
+        68102,
+        73222
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "0e4cb65354379bb1c9aa370dc73ba8bbc19548d8aeceb21b87f1d74a3543a63d",
+      "sha256_png": "e3f66410a8def1c2edaee7bbef554e1f03b032b0000066e8323209be74b66f44",
+      "mpp_x": 1.28140625,
+      "mpp_y": 1.28125,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_012",
+      "contour_id": "C1",
+      "file": "contours/case_012/C1.png",
+      "level0_bounds": [
+        6215,
+        7713,
+        9264,
+        10000
+      ],
+      "slide_level0_size": [
+        29318,
+        26246
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "c577d5879084b714dda6d8d241b95b5d0898232b269160930e8b103f5e04864e",
+      "sha256_png": "8c5c0ef7ebc12335f241f2bdae227d0195dbdaa0b19fa1ebd3427be32c449998",
+      "mpp_x": 0.47640625,
+      "mpp_y": 0.4764583333333333,
+      "source_level": 0,
+      "source_downsample": 1
+    },
+    {
+      "case_id": "case_012",
+      "contour_id": "C2",
+      "file": "contours/case_012/C2.png",
+      "level0_bounds": [
+        6245,
+        18211,
+        8473,
+        19882
+      ],
+      "slide_level0_size": [
+        29318,
+        26246
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "dc5fb80efe4865e802b294a16d4590efec05bbf701a9b917cde194105d54f7b9",
+      "sha256_png": "c4900220320f12059679bd7d6f503fca685e9d6810b5e58a102759aa2f2fa229",
+      "mpp_x": 0.348125,
+      "mpp_y": 0.348125,
+      "source_level": 0,
+      "source_downsample": 1
+    },
+    {
+      "case_id": "case_013",
+      "contour_id": "C2",
+      "file": "contours/case_013/C2.png",
+      "level0_bounds": [
+        3568,
+        17334,
+        4773,
+        18238
+      ],
+      "slide_level0_size": [
+        22150,
+        23174
+      ],
+      "image_size": [
+        1205,
+        904
+      ],
+      "sha256_rgb": "378b784abe148265fbeff8f5a6881f292f97ee82b2bc7548b6f35752ef4c073d",
+      "sha256_png": "9e491a0fb26785973ca2dfbb7557382e2d08dde5267412a25530b82a221eb527",
+      "mpp_x": 0.25,
+      "mpp_y": 0.25,
+      "source_level": 0,
+      "source_downsample": 1
+    },
+    {
+      "case_id": "case_013",
+      "contour_id": "C1",
+      "file": "contours/case_013/C1.png",
+      "level0_bounds": [
+        10287,
+        5562,
+        12048,
+        6883
+      ],
+      "slide_level0_size": [
+        22150,
+        23174
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "0f3991f84c42ea4f18180fa09075eb7effc6da50d96f10ad1ae83e76be30411d",
+      "sha256_png": "2186583ed7d959248d570dd262022838a4aeb1088b73820c3eada0410ad1abf4",
+      "mpp_x": 0.27515625,
+      "mpp_y": 0.27520833333333333,
+      "source_level": 0,
+      "source_downsample": 1
+    },
+    {
+      "case_id": "case_014",
+      "contour_id": "C2",
+      "file": "contours/case_014/C2.png",
+      "level0_bounds": [
+        18672,
+        20724,
+        28923,
+        28413
+      ],
+      "slide_level0_size": [
+        73222,
+        66054
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "54da5af68bc44a018cd6c57c81915462ab1cba5846e9d2c6924f4247929fca89",
+      "sha256_png": "41aeb9e2d61995f64d8472e71c8c2b9c13a0a279afd4326fdc2ba328d8495331",
+      "mpp_x": 1.60171875,
+      "mpp_y": 1.601875,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_014",
+      "contour_id": "C1",
+      "file": "contours/case_014/C1.png",
+      "level0_bounds": [
+        30167,
+        30903,
+        50084,
+        45842
+      ],
+      "slide_level0_size": [
+        73222,
+        66054
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "b350a19f82f891d57ec674f44a2a9cc59ea63392f086139ce5f51a8997ce9119",
+      "sha256_png": "48d2dd1f44405b445d6e8eca36887a1666aec1df98f6257ab270cadea3eba159",
+      "mpp_x": 3.11203125,
+      "mpp_y": 3.1122916666666667,
+      "source_level": 3,
+      "source_downsample": 8
+    },
+    {
+      "case_id": "case_015",
+      "contour_id": "C1",
+      "file": "contours/case_015/C1.png",
+      "level0_bounds": [
+        1043,
+        8322,
+        9385,
+        14581
+      ],
+      "slide_level0_size": [
+        23174,
+        19078
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "bc66cb8bdfdd745835060a90d4b97f0d738c0016e5fe9581709a78c50332b4b6",
+      "sha256_png": "15778d3e9814569e60930427841a093b7266ebf47579832c4e6440e4efe0b3ce",
+      "mpp_x": 1.3034375,
+      "mpp_y": 1.3039583333333333,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_015",
+      "contour_id": "C2",
+      "file": "contours/case_015/C2.png",
+      "level0_bounds": [
+        12259,
+        9736,
+        21436,
+        16621
+      ],
+      "slide_level0_size": [
+        23174,
+        19078
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "ef078a2353075efedd6b0f2104b8430f230eb22a2298fa6779d9482c3ecc76ea",
+      "sha256_png": "b12ce2db546b479a57ac9c1e57f8754937458ab18eb9519dc4ef94acec7154f1",
+      "mpp_x": 1.43390625,
+      "mpp_y": 1.434375,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_015",
+      "contour_id": "C3",
+      "file": "contours/case_015/C3.png",
+      "level0_bounds": [
+        6327,
+        11150,
+        14206,
+        17061
+      ],
+      "slide_level0_size": [
+        23174,
+        19078
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "f005088df252ffc149edf566eca670b800c3d4feb2593476ba6cd1016347ce3a",
+      "sha256_png": "10a6187cfd71d783f69771404c88dddad051f5c2994d5cb695eeb4c6b3bc20f7",
+      "mpp_x": 1.23109375,
+      "mpp_y": 1.2314583333333333,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_016",
+      "contour_id": "C1",
+      "file": "contours/case_016/C1.png",
+      "level0_bounds": [
+        23085,
+        7118,
+        28355,
+        11069
+      ],
+      "slide_level0_size": [
+        31366,
+        26246
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "7a0927a8a3b9e827b9aab7a6a79c953953076effccf9674a256ba0bfa55b04eb",
+      "sha256_png": "985779d1fece8f2c5527dda2c1f8649c6d9058fca724abfbd794e85eee9e987a",
+      "mpp_x": 0.8234375,
+      "mpp_y": 0.823125,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_017",
+      "contour_id": "C1",
+      "file": "contours/case_017/C1.png",
+      "level0_bounds": [
+        2957,
+        6334,
+        7858,
+        10007
+      ],
+      "slide_level0_size": [
+        42246,
+        27910
+      ],
+      "image_size": [
+        1600,
+        1199
+      ],
+      "sha256_rgb": "992a115e75a4a1f5d72b4ad5238e53b0ae41a70e418c5a5a82c01a3137cfab06",
+      "sha256_png": "16db6115e3f45f74ee2e540010b15d7cde6d9ad46e297a2294e1416e02d8e2e8",
+      "mpp_x": 0.76578125,
+      "mpp_y": 0.7658465387823186,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_017",
+      "contour_id": "C2",
+      "file": "contours/case_017/C2.png",
+      "level0_bounds": [
+        23996,
+        12498,
+        30079,
+        17058
+      ],
+      "slide_level0_size": [
+        42246,
+        27910
+      ],
+      "image_size": [
+        1600,
+        1199
+      ],
+      "sha256_rgb": "ca89e0efff1e17bd42596a9e7f80934ef835ef82c871819e600ff15c592aea39",
+      "sha256_png": "2cb2fcab79b3202b7ec87c6e4bbebda6eac93646a3fa598cb2a5a9f5687f4430",
+      "mpp_x": 0.95046875,
+      "mpp_y": 0.950792326939116,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_017",
+      "contour_id": "C3",
+      "file": "contours/case_017/C3.png",
+      "level0_bounds": [
+        34050,
+        16847,
+        40641,
+        21788
+      ],
+      "slide_level0_size": [
+        42246,
+        27910
+      ],
+      "image_size": [
+        1600,
+        1199
+      ],
+      "sha256_rgb": "311af65a3fce0758c8c0cab9a6cbba7e1d15e00e376180f5980933f372caf588",
+      "sha256_png": "55b6f28008912a3edd3311534f807a13deaabd8bca2c81dfd4d13ad80ee96b03",
+      "mpp_x": 1.02984375,
+      "mpp_y": 1.03023352793995,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_018",
+      "contour_id": "C1",
+      "file": "contours/case_018/C1.png",
+      "level0_bounds": [
+        13451,
+        43953,
+        36185,
+        61004
+      ],
+      "slide_level0_size": [
+        94726,
+        94726
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "d04c969ca51f31bcbb0899fa99688cb9dc91c28ad32aab61938e4c7f7ee4e8f0",
+      "sha256_png": "18dad3a64aaead98caf2299af0f83c9f0dd0617758f1352100ac04676b905208",
+      "mpp_x": 3.5521875,
+      "mpp_y": 3.5522916666666666,
+      "source_level": 3,
+      "source_downsample": 8
+    },
+    {
+      "case_id": "case_018",
+      "contour_id": "C3",
+      "file": "contours/case_018/C3.png",
+      "level0_bounds": [
+        61382,
+        20082,
+        94726,
+        45090
+      ],
+      "slide_level0_size": [
+        94726,
+        94726
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "4f916b003baf1e20f3725b8a9e0a002f0f73191bd4f99f5d0f1e93664c584d65",
+      "sha256_png": "9ece83c2f35292a1809f0a71163d6683ded9f68abef90dc820bc9cc6f01c1840",
+      "mpp_x": 5.21,
+      "mpp_y": 5.21,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_018",
+      "contour_id": "C2",
+      "file": "contours/case_018/C2.png",
+      "level0_bounds": [
+        36848,
+        56741,
+        71708,
+        82885
+      ],
+      "slide_level0_size": [
+        94726,
+        94726
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "7a57e7683fc0006a4609f0096fbf0b2e5364532a52fd1d66a8fec4dbdf31933d",
+      "sha256_png": "595e1201726c4f76fc04f1c2e992d3ec2f9d711343d745a519fcdc73ad3d14e1",
+      "mpp_x": 5.446875,
+      "mpp_y": 5.446666666666666,
+      "source_level": 4,
+      "source_downsample": 16
+    },
+    {
+      "case_id": "case_019",
+      "contour_id": "C2",
+      "file": "contours/case_019/C2.png",
+      "level0_bounds": [
+        77188,
+        48138,
+        82718,
+        52284
+      ],
+      "slide_level0_size": [
+        115206,
+        99846
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "8eed54fffbd7348b0cba34d8c9b37b1caf8d27edf0f3818512bf39ce4d0b47a4",
+      "sha256_png": "fdce70a6ddc81953969f38281338bd1ff4f0284442027d8e5a131607db896e95",
+      "mpp_x": 0.8640625,
+      "mpp_y": 0.86375,
+      "source_level": 1,
+      "source_downsample": 2
+    },
+    {
+      "case_id": "case_019",
+      "contour_id": "C1",
+      "file": "contours/case_019/C1.png",
+      "level0_bounds": [
+        79838,
+        42495,
+        87211,
+        48023
+      ],
+      "slide_level0_size": [
+        115206,
+        99846
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "0684dc09d385d9968b4c6dfe2280a7b63e928f50858f7025500af2c4c741d706",
+      "sha256_png": "69dbf60aca29d073f413de543ed49477b0df9f2deb189cba58ba63e0bcb13239",
+      "mpp_x": 1.15203125,
+      "mpp_y": 1.1516666666666666,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_019",
+      "contour_id": "C3",
+      "file": "contours/case_019/C3.png",
+      "level0_bounds": [
+        75921,
+        51017,
+        82372,
+        55854
+      ],
+      "slide_level0_size": [
+        115206,
+        99846
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "92d4f5877fa69389c218aee33cd07a5a7d8955c57349dbd6e7c65152c8fdac7c",
+      "sha256_png": "9105ac7fbf398485bbdc2bedfc967932b00247e2b541e0634a34996802d67348",
+      "mpp_x": 1.00796875,
+      "mpp_y": 1.0077083333333334,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_020",
+      "contour_id": "C1",
+      "file": "contours/case_020/C1.png",
+      "level0_bounds": [
+        6316,
+        4195,
+        9436,
+        6534
+      ],
+      "slide_level0_size": [
+        23814,
+        37126
+      ],
+      "image_size": [
+        1600,
+        1199
+      ],
+      "sha256_rgb": "22f6dcf6cc76af2ca90ea2626b71b5d65d0aa4a69a393d21af9c85c8144e513c",
+      "sha256_png": "ae5d3d5655589fe08a57258ca09c288e37d3cc873238d4cde6b49bf6985a2264",
+      "mpp_x": 0.4875,
+      "mpp_y": 0.48769808173477897,
+      "source_level": 0,
+      "source_downsample": 1
+    },
+    {
+      "case_id": "case_020",
+      "contour_id": "C2",
+      "file": "contours/case_020/C2.png",
+      "level0_bounds": [
+        5313,
+        4938,
+        7245,
+        6386
+      ],
+      "slide_level0_size": [
+        23814,
+        37126
+      ],
+      "image_size": [
+        1600,
+        1199
+      ],
+      "sha256_rgb": "8f9acd2c8b890feb62282a9d856bf66d9cb70a8b0848612141755f1b47d999c2",
+      "sha256_png": "a3789514b381cc6d7bc54cff3226697976e3fe4c09195a1d28a180b1c105c2ca",
+      "mpp_x": 0.301875,
+      "mpp_y": 0.3019182652210175,
+      "source_level": 0,
+      "source_downsample": 1
+    },
+    {
+      "case_id": "case_020",
+      "contour_id": "C3",
+      "file": "contours/case_020/C3.png",
+      "level0_bounds": [
+        4198,
+        5123,
+        5536,
+        6126
+      ],
+      "slide_level0_size": [
+        23814,
+        37126
+      ],
+      "image_size": [
+        1338,
+        1003
+      ],
+      "sha256_rgb": "4311fd11b7602b8ea743862ce737b4a01a15b9bdb78efffc8879d94d791ee205",
+      "sha256_png": "8092eac9ad54e420b5f3bd62d379847cc5d7b862457ecca5c47c08552e13d66f",
+      "mpp_x": 0.25,
+      "mpp_y": 0.25,
+      "source_level": 0,
+      "source_downsample": 1
+    },
+    {
+      "case_id": "case_021",
+      "contour_id": "C1",
+      "file": "contours/case_021/C1.png",
+      "level0_bounds": [
+        72151,
+        56619,
+        80262,
+        62704
+      ],
+      "slide_level0_size": [
+        84486,
+        69126
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "2137450216e189c59094fd493b0569b321bdfadadc1b548d98179d0446198409",
+      "sha256_png": "7a04eadaf53532b705b6572c37abb68a621781036654448ff71ec972d4ec0b46",
+      "mpp_x": 1.26734375,
+      "mpp_y": 1.2677083333333334,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_022",
+      "contour_id": "C3",
+      "file": "contours/case_022/C3.png",
+      "level0_bounds": [
+        38351,
+        11199,
+        50896,
+        20606
+      ],
+      "slide_level0_size": [
+        89606,
+        70150
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "d216426d43d6170ac3f9a6db71e4b84854c0381d86cf4895624f024325f7a250",
+      "sha256_png": "c9197f5c60a14f8628cc207d4d6988ef3a1ac96a78d7f25c4043ebb9d4b074a0",
+      "mpp_x": 1.96015625,
+      "mpp_y": 1.9597916666666666,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_022",
+      "contour_id": "C2",
+      "file": "contours/case_022/C2.png",
+      "level0_bounds": [
+        59946,
+        41839,
+        76434,
+        54203
+      ],
+      "slide_level0_size": [
+        89606,
+        70150
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "7393bd70d0e5f31e8f71fe23aafe07a35fd9e9f47a78b59889f3d97f22c7222f",
+      "sha256_png": "ac7d353066e336e3572cb5173daa9016011720b518edcbd9f5d9ec72b45df5a4",
+      "mpp_x": 2.57625,
+      "mpp_y": 2.575833333333333,
+      "source_level": 3,
+      "source_downsample": 8
+    },
+    {
+      "case_id": "case_022",
+      "contour_id": "C1",
+      "file": "contours/case_022/C1.png",
+      "level0_bounds": [
+        48208,
+        46767,
+        77240,
+        68537
+      ],
+      "slide_level0_size": [
+        89606,
+        70150
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "575cc325584461ec4819bfebe9a9055b078dd3a0563c7e2dddbe70169edb2b3a",
+      "sha256_png": "0777d10c34165c50d3245393bace8e309d27228e3174fb468021a535bfbd90ab",
+      "mpp_x": 4.53625,
+      "mpp_y": 4.535416666666666,
+      "source_level": 4,
+      "source_downsample": 16
+    },
+    {
+      "case_id": "case_023",
+      "contour_id": "C1",
+      "file": "contours/case_023/C1.png",
+      "level0_bounds": [
+        33799,
+        10730,
+        47833,
+        21262
+      ],
+      "slide_level0_size": [
+        49414,
+        33030
+      ],
+      "image_size": [
+        1600,
+        1201
+      ],
+      "sha256_rgb": "32c342f67b450b47ea22ce5432d8503fbf5cf1d1512d65efc4c21fbf1cd15c1d",
+      "sha256_png": "f0e3e2995b7f5b7904cef22d498e3c77303b259118e467d4d58e282d64186ed7",
+      "mpp_x": 2.1928125,
+      "mpp_y": 2.1923397169025813,
+      "source_level": 3,
+      "source_downsample": 8
+    },
+    {
+      "case_id": "case_024",
+      "contour_id": "C1",
+      "file": "contours/case_024/C1.png",
+      "level0_bounds": [
+        114615,
+        132,
+        126721,
+        9214
+      ],
+      "slide_level0_size": [
+        131590,
+        46598
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "3e8087c575d5f20fe4b600066622e9a0f11255e98b30f5d86911001e97b7eccb",
+      "sha256_png": "26af194e0bce4a03cbd7c2613b3b581ec584f3de38023ea4225183667b858656",
+      "mpp_x": 1.8915625,
+      "mpp_y": 1.8920833333333333,
+      "source_level": 2,
+      "source_downsample": 4
+    },
+    {
+      "case_id": "case_024",
+      "contour_id": "C2",
+      "file": "contours/case_024/C2.png",
+      "level0_bounds": [
+        119484,
+        1316,
+        131590,
+        10399
+      ],
+      "slide_level0_size": [
+        131590,
+        46598
+      ],
+      "image_size": [
+        1600,
+        1200
+      ],
+      "sha256_rgb": "c95c6d12c98034f1e636f71e575f1837806603d5e69d4face8a6ca2b535ab0de",
+      "sha256_png": "008c1b385f74899c5cae7baac496b110d9bfe329cce3651548a7c77571674d0d",
+      "mpp_x": 1.8915625,
+      "mpp_y": 1.8922916666666667,
+      "source_level": 1,
+      "source_downsample": 2
+    }
+  ]
+}

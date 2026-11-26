@@ -1,0 +1,720 @@
+[
+  {
+    "NA_reason": null,
+    "accepted": 798,
+    "adapter_lambda": null,
+    "balanced_accuracy": 0.7799789746028649,
+    "binary_high_risk": {
+      "AUROC": 0.9670252749470285,
+      "false_negative": 41,
+      "false_positive": 35,
+      "sensitivity": 0.8903743315508021,
+      "specificity": 0.9174528301886793,
+      "threshold_inclusive": 0.5
+    },
+    "branch": "M0",
+    "c18": false,
+    "cohort": "available_known_truth",
+    "confusion_matrix": [
+      [
+        125,
+        56,
+        8,
+        1
+      ],
+      [
+        34,
+        174,
+        26,
+        0
+      ],
+      [
+        4,
+        25,
+        177,
+        2
+      ],
+      [
+        8,
+        3,
+        11,
+        144
+      ]
+    ],
+    "confusion_true_row_fraction": [
+      [
+        0.6578947368421053,
+        0.29473684210526313,
+        0.042105263157894736,
+        0.005263157894736842
+      ],
+      [
+        0.1452991452991453,
+        0.7435897435897436,
+        0.1111111111111111,
+        0.0
+      ],
+      [
+        0.019230769230769232,
+        0.1201923076923077,
+        0.8509615384615384,
+        0.009615384615384616
+      ],
+      [
+        0.04819277108433735,
+        0.018072289156626505,
+        0.06626506024096386,
+        0.8674698795180723
+      ]
+    ],
+    "confusion_with_refusal": [
+      [
+        125,
+        56,
+        8,
+        1,
+        1
+      ],
+      [
+        34,
+        174,
+        26,
+        0,
+        2
+      ],
+      [
+        4,
+        25,
+        177,
+        2,
+        0
+      ],
+      [
+        8,
+        3,
+        11,
+        144,
+        0
+      ]
+    ],
+    "confusion_with_refusal_true_row_fraction": [
+      [
+        0.6544502617801047,
+        0.2931937172774869,
+        0.041884816753926704,
+        0.005235602094240838,
+        0.005235602094240838
+      ],
+      [
+        0.1440677966101695,
+        0.7372881355932204,
+        0.11016949152542373,
+        0.0,
+        0.00847457627118644
+      ],
+      [
+        0.019230769230769232,
+        0.1201923076923077,
+        0.8509615384615384,
+        0.009615384615384616,
+        0.0
+      ],
+      [
+        0.04819277108433735,
+        0.018072289156626505,
+        0.06626506024096386,
+        0.8674698795180723,
+        0.0
+      ]
+    ],
+    "coverage": 0.9962546816479401,
+    "coverage_official": 0.9962546816479401,
+    "encoder": "phikon",
+    "high_risk_to_low_risk": 40,
+    "known_truth": 801,
+    "macro_f1": 0.7858053645686613,
+    "malignant_AP": 0.9748922989643632,
+    "malignant_to_normal_inflammation": 8,
+    "missing_truth": 0,
+    "official_roster": 801,
+    "per_class": [
+      {
+        "class": "normal_inflammation",
+        "f1": 0.6925207756232687,
+        "false_negative": 65,
+        "false_positive": 46,
+        "ovr_auroc": 0.92485283933518,
+        "recall": 0.6578947368421053,
+        "support": 190,
+        "true_positive": 125
+      },
+      {
+        "class": "low_grade",
+        "f1": 0.7073170731707317,
+        "false_negative": 60,
+        "false_positive": 84,
+        "ovr_auroc": 0.888025095471904,
+        "recall": 0.7435897435897436,
+        "support": 234,
+        "true_positive": 174
+      },
+      {
+        "class": "high_grade",
+        "f1": 0.8232558139534883,
+        "false_negative": 31,
+        "false_positive": 45,
+        "ovr_auroc": 0.9566166883963494,
+        "recall": 0.8509615384615384,
+        "support": 208,
+        "true_positive": 177
+      },
+      {
+        "class": "malignant",
+        "f1": 0.9201277955271565,
+        "false_negative": 22,
+        "false_positive": 3,
+        "ovr_auroc": 0.98810431599817,
+        "recall": 0.8674698795180723,
+        "support": 166,
+        "true_positive": 144
+      }
+    ],
+    "refusal_as_FN": {
+      "NA_reason": null,
+      "balanced_accuracy": 0.777542453838234,
+      "macro_f1": 0.7846111963957053,
+      "per_class": [
+        {
+          "class": "normal_inflammation",
+          "f1": 0.6906077348066298,
+          "false_negative": 66,
+          "false_positive": 46,
+          "recall": 0.6544502617801047,
+          "support": 191,
+          "true_positive": 125
+        },
+        {
+          "class": "low_grade",
+          "f1": 0.7044534412955465,
+          "false_negative": 62,
+          "false_positive": 84,
+          "recall": 0.7372881355932204,
+          "support": 236,
+          "true_positive": 174
+        },
+        {
+          "class": "high_grade",
+          "f1": 0.8232558139534883,
+          "false_negative": 31,
+          "false_positive": 45,
+          "recall": 0.8509615384615384,
+          "support": 208,
+          "true_positive": 177
+        },
+        {
+          "class": "malignant",
+          "f1": 0.9201277955271565,
+          "false_negative": 22,
+          "false_positive": 3,
+          "recall": 0.8674698795180723,
+          "support": 166,
+          "true_positive": 144
+        }
+      ]
+    },
+    "refusal_reason_counts": {
+      "NO_TISSUE": 3
+    },
+    "representation_id": "phikon/M0",
+    "run_id": "phikon/M0/seed-20260426",
+    "seed": 20260426,
+    "status_counts": {
+      "COMPLETE": 798,
+      "NO_TISSUE": 3
+    },
+    "subgroup": "all",
+    "successful_predictions": 798,
+    "support": [
+      191,
+      236,
+      208,
+      166
+    ]
+  },
+  {
+    "NA_reason": null,
+    "accepted": 798,
+    "adapter_lambda": null,
+    "balanced_accuracy": 0.7799789746028649,
+    "binary_high_risk": {
+      "AUROC": 0.9670252749470285,
+      "false_negative": 41,
+      "false_positive": 35,
+      "sensitivity": 0.8903743315508021,
+      "specificity": 0.9174528301886793,
+      "threshold_inclusive": 0.5
+    },
+    "branch": "M0",
+    "c18": false,
+    "cohort": "C18",
+    "confusion_matrix": [
+      [
+        125,
+        56,
+        8,
+        1
+      ],
+      [
+        34,
+        174,
+        26,
+        0
+      ],
+      [
+        4,
+        25,
+        177,
+        2
+      ],
+      [
+        8,
+        3,
+        11,
+        144
+      ]
+    ],
+    "confusion_true_row_fraction": [
+      [
+        0.6578947368421053,
+        0.29473684210526313,
+        0.042105263157894736,
+        0.005263157894736842
+      ],
+      [
+        0.1452991452991453,
+        0.7435897435897436,
+        0.1111111111111111,
+        0.0
+      ],
+      [
+        0.019230769230769232,
+        0.1201923076923077,
+        0.8509615384615384,
+        0.009615384615384616
+      ],
+      [
+        0.04819277108433735,
+        0.018072289156626505,
+        0.06626506024096386,
+        0.8674698795180723
+      ]
+    ],
+    "confusion_with_refusal": [
+      [
+        125,
+        56,
+        8,
+        1,
+        0
+      ],
+      [
+        34,
+        174,
+        26,
+        0,
+        0
+      ],
+      [
+        4,
+        25,
+        177,
+        2,
+        0
+      ],
+      [
+        8,
+        3,
+        11,
+        144,
+        0
+      ]
+    ],
+    "confusion_with_refusal_true_row_fraction": [
+      [
+        0.6578947368421053,
+        0.29473684210526313,
+        0.042105263157894736,
+        0.005263157894736842,
+        0.0
+      ],
+      [
+        0.1452991452991453,
+        0.7435897435897436,
+        0.1111111111111111,
+        0.0,
+        0.0
+      ],
+      [
+        0.019230769230769232,
+        0.1201923076923077,
+        0.8509615384615384,
+        0.009615384615384616,
+        0.0
+      ],
+      [
+        0.04819277108433735,
+        0.018072289156626505,
+        0.06626506024096386,
+        0.8674698795180723,
+        0.0
+      ]
+    ],
+    "coverage": 1.0,
+    "coverage_official": 1.0,
+    "encoder": "phikon",
+    "high_risk_to_low_risk": 40,
+    "known_truth": 798,
+    "macro_f1": 0.7858053645686613,
+    "malignant_AP": 0.9748922989643632,
+    "malignant_to_normal_inflammation": 8,
+    "missing_truth": 0,
+    "official_roster": 798,
+    "per_class": [
+      {
+        "class": "normal_inflammation",
+        "f1": 0.6925207756232687,
+        "false_negative": 65,
+        "false_positive": 46,
+        "ovr_auroc": 0.92485283933518,
+        "recall": 0.6578947368421053,
+        "support": 190,
+        "true_positive": 125
+      },
+      {
+        "class": "low_grade",
+        "f1": 0.7073170731707317,
+        "false_negative": 60,
+        "false_positive": 84,
+        "ovr_auroc": 0.888025095471904,
+        "recall": 0.7435897435897436,
+        "support": 234,
+        "true_positive": 174
+      },
+      {
+        "class": "high_grade",
+        "f1": 0.8232558139534883,
+        "false_negative": 31,
+        "false_positive": 45,
+        "ovr_auroc": 0.9566166883963494,
+        "recall": 0.8509615384615384,
+        "support": 208,
+        "true_positive": 177
+      },
+      {
+        "class": "malignant",
+        "f1": 0.9201277955271565,
+        "false_negative": 22,
+        "false_positive": 3,
+        "ovr_auroc": 0.98810431599817,
+        "recall": 0.8674698795180723,
+        "support": 166,
+        "true_positive": 144
+      }
+    ],
+    "refusal_as_FN": {
+      "NA_reason": null,
+      "balanced_accuracy": 0.7799789746028649,
+      "macro_f1": 0.7858053645686613,
+      "per_class": [
+        {
+          "class": "normal_inflammation",
+          "f1": 0.6925207756232687,
+          "false_negative": 65,
+          "false_positive": 46,
+          "recall": 0.6578947368421053,
+          "support": 190,
+          "true_positive": 125
+        },
+        {
+          "class": "low_grade",
+          "f1": 0.7073170731707317,
+          "false_negative": 60,
+          "false_positive": 84,
+          "recall": 0.7435897435897436,
+          "support": 234,
+          "true_positive": 174
+        },
+        {
+          "class": "high_grade",
+          "f1": 0.8232558139534883,
+          "false_negative": 31,
+          "false_positive": 45,
+          "recall": 0.8509615384615384,
+          "support": 208,
+          "true_positive": 177
+        },
+        {
+          "class": "malignant",
+          "f1": 0.9201277955271565,
+          "false_negative": 22,
+          "false_positive": 3,
+          "recall": 0.8674698795180723,
+          "support": 166,
+          "true_positive": 144
+        }
+      ]
+    },
+    "refusal_reason_counts": {},
+    "representation_id": "phikon/M0",
+    "run_id": "phikon/M0/seed-20260426",
+    "seed": 20260426,
+    "status_counts": {
+      "COMPLETE": 798
+    },
+    "subgroup": "all",
+    "successful_predictions": 798,
+    "support": [
+      190,
+      234,
+      208,
+      166
+    ]
+  },
+  {
+    "NA_reason": "MISSING_TRUE_CLASS",
+    "accepted": 0,
+    "adapter_lambda": null,
+    "balanced_accuracy": null,
+    "binary_high_risk": {
+      "AUROC": null,
+      "false_negative": 0,
+      "false_positive": 0,
+      "sensitivity": null,
+      "specificity": null,
+      "threshold_inclusive": 0.5
+    },
+    "branch": "M0",
+    "c18": false,
+    "cohort": "available_known_truth",
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_true_row_fraction": [
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "confusion_with_refusal": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_with_refusal_true_row_fraction": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "coverage": null,
+    "coverage_official": null,
+    "encoder": "phikon",
+    "high_risk_to_low_risk": 0,
+    "known_truth": 0,
+    "macro_f1": null,
+    "malignant_AP": null,
+    "malignant_to_normal_inflammation": 0,
+    "missing_truth": 0,
+    "official_roster": 0,
+    "per_class": [
+      {
+        "class": "normal_inflammation",
+        "f1": null,
+        "false_negative": 0,
+        "false_positive": 0,
+        "ovr_auroc": null,
+        "recall": null,
+        "support": 0,
+        "true_positive": 0
+      },
+      {
+        "class": "low_grade",
+        "f1": null,
+        "false_negative": 0,
+        "false_positive": 0,
+        "ovr_auroc": null,
+        "recall": null,
+        "support": 0,
+        "true_positive": 0
+      },
+      {
+        "class": "high_grade",
+        "f1": null,
+        "false_negative": 0,
+        "false_positive": 0,
+        "ovr_auroc": null,
+        "recall": null,
+        "support": 0,
+        "true_positive": 0
+      },
+      {
+        "class": "malignant",
+        "f1": null,
+        "false_negative": 0,
+        "false_positive": 0,
+        "ovr_auroc": null,
+        "recall": null,
+        "support": 0,
+        "true_positive": 0
+      }
+    ],
+    "refusal_as_FN": {
+      "NA_reason": "MISSING_TRUE_CLASS",
+      "balanced_accuracy": null,
+      "macro_f1": null,
+      "per_class": [
+        {
+          "class": "normal_inflammation",
+          "f1": null,
+          "false_negative": 0,
+          "false_positive": 0,
+          "recall": null,
+          "support": 0,
+          "true_positive": 0
+        },
+        {
+          "class": "low_grade",
+          "f1": null,
+          "false_negative": 0,
+          "false_positive": 0,
+          "recall": null,
+          "support": 0,
+          "true_positive": 0
+        },
+        {
+          "class": "high_grade",
+          "f1": null,
+          "false_negative": 0,
+          "false_positive": 0,
+          "recall": null,
+          "support": 0,
+          "true_positive": 0
+        },
+        {
+          "class": "malignant",
+          "f1": null,
+          "false_negative": 0,
+          "false_positive": 0,
+          "recall": null,
+          "support": 0,
+          "true_positive": 0
+        }
+      ]
+    },
+    "refusal_reason_counts": {},
+    "representation_id": "phikon/M0",
+    "run_id": "phikon/M0/seed-20260426",
+    "seed": 20260426,
+    "status_counts": {},
+    "subgroup": "unknown_site",
+    "successful_predictions": 0,
+    "support": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

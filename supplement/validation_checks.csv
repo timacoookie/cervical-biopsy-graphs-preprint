@@ -1,0 +1,9 @@
+metric,representation,teacher,lambda,split,windows,slides,value
+normalized_pairwise_distance_error,phikon/M1,GINE,0.0,validation,490322,563,0.046737025626939474
+normalized_pairwise_distance_error,phikon/M4-GINE,GINE,0.3,validation,490322,563,0.03826630344998703
+normalized_pairwise_distance_error,uni/M1,GINE,0.0,validation,490322,563,0.03681543710615082
+normalized_pairwise_distance_error,uni/M4-GINE,GINE,0.3,validation,490322,563,0.03578866234542477
+balanced_local_macro_F1,graph teacher,GINE,,validation,490322,563,0.6086308676428138
+balanced_local_macro_F1,graph teacher,TransformerConv,,validation,490322,563,0.6009187806303244
+balanced_local_macro_F1,phikon/M1,,,validation,490322,563,0.7816444151626385
+balanced_local_macro_F1,uni/M1,,,validation,490322,563,0.7899623541987828

@@ -1,0 +1,4 @@
+Case,Reference diagnosis,Predicted diagnosis (M1 → M4-GINE),Reference-class probability (M1 → M4-GINE)
+Corrected,High grade,Low grade → High grade,0.41380 → 0.61956
+Worsened,Malignant,Malignant → High grade,0.52894 → 0.46210
+Same diagnosis,Malignant,Malignant → Malignant,0.99999 → 0.99997

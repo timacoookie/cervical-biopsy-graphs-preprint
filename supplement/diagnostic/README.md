@@ -1,0 +1,5 @@
+# Reading the validation and test scores
+
+The morphology readouts in [n20_summary.csv](n20_summary.csv) use validation fields. Each of the 32 image representations has four rows, one for each combination of readout (ridge or MLP) and training weights. The primary score gives equal weight to each of five nuclear descriptor families. For the ridge and MLP scores in Table 2 and Table S6, select the rows with `scheme=class_equal` and `evaluation=class_wsi_equal`. See the [morphology and retrieval guide](../TABLES.md#morphology-and-retrieval) for row keys and weighting.
+
+For the TEST scores in Table S2, [diagnostic_all_runs.csv](diagnostic_all_runs.csv) gives `macro_f1` for each of the 96 slide-classifier fits on the 798 evaluable slides. Select `cohort=C18` and `subgroup=all`. [official_test_metrics.csv](official_test_metrics.csv) gives coverage on the 801-slide roster and includes results by preparation group. [Whole-slide diagnosis](../TABLES.md#whole-slide-diagnosis) explains the cohort, missing predictions and group totals.

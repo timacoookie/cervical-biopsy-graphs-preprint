@@ -1,0 +1,8 @@
+__pycache__/
+/inputs/
+/weights/
+/derived/
+/cache/
+/runs/
+/release_assets/ICAIRD_pathologist_atlas_offline.zip
+/supplement/pathologist_review/atlas_24.pdf

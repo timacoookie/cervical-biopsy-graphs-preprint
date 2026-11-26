@@ -1,0 +1,112 @@
+{
+  "train_batch": 1024,
+  "valid_batch": 1024,
+  "train_cycle_quota": [
+    37773,
+    31995,
+    37773,
+    37773
+  ],
+  "max_cycles": 120,
+  "model_seed": 20261102,
+  "sampler_seed": 20261101,
+  "optimizer": {
+    "amsgrad": false,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "decay_policy": "all",
+    "eps": 1e-08,
+    "lr": 0.0001,
+    "name": "AdamW",
+    "weight_decay": 0.0001
+  },
+  "scheduler": {
+    "cooldown": 0,
+    "eps": 1e-08,
+    "factor": 0.5,
+    "min_lr": 1e-06,
+    "name": "ReduceLROnPlateau",
+    "patience": 5,
+    "patience_unit": "full_validations",
+    "threshold": 0.001,
+    "threshold_mode": "abs"
+  },
+  "precision": {
+    "amp": false,
+    "dtype": "float32",
+    "tf32": false
+  },
+  "early_stopping": {
+    "enabled": true,
+    "min_delta": 0.001,
+    "patience": 24,
+    "patience_unit": "full_validations"
+  },
+  "valid_every_cycles": 1,
+  "valid_at_end": true,
+  "variants": {
+    "M1": {
+      "mode": "M1",
+      "lambda_hint": 0.0
+    },
+    "M2-L0.3": {
+      "mode": "M2",
+      "lambda_hint": 0.3
+    },
+    "M2-L1.0": {
+      "mode": "M2",
+      "lambda_hint": 1.0
+    },
+    "M3-GINE-L0.3": {
+      "mode": "M3-GINE",
+      "lambda_hint": 0.3
+    },
+    "M3-GINE-L1.0": {
+      "mode": "M3-GINE",
+      "lambda_hint": 1.0
+    },
+    "M3-TC-L0.3": {
+      "mode": "M3-TC",
+      "lambda_hint": 0.3
+    },
+    "M3-TC-L1.0": {
+      "mode": "M3-TC",
+      "lambda_hint": 1.0
+    },
+    "M4-GINE-L0.3": {
+      "mode": "M4-GINE",
+      "lambda_hint": 0.3
+    },
+    "M4-GINE-L1.0": {
+      "mode": "M4-GINE",
+      "lambda_hint": 1.0
+    },
+    "M4-TC-L0.3": {
+      "mode": "M4-TC",
+      "lambda_hint": 0.3
+    },
+    "M4-TC-L1.0": {
+      "mode": "M4-TC",
+      "lambda_hint": 1.0
+    },
+    "M5-GINE-L0.3": {
+      "mode": "M5-GINE",
+      "lambda_hint": 0.3
+    },
+    "M5-GINE-L1.0": {
+      "mode": "M5-GINE",
+      "lambda_hint": 1.0
+    },
+    "M5-TC-L0.3": {
+      "mode": "M5-TC",
+      "lambda_hint": 0.3
+    },
+    "M5-TC-L1.0": {
+      "mode": "M5-TC",
+      "lambda_hint": 1.0
+    }
+  },
+  "donor_seed": 20261104
+}

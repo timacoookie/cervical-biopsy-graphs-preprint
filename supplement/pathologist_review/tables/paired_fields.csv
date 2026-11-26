@@ -1,0 +1,25 @@
+﻿case_id,reference_class,displayed_model,top_field_id,top_field_rating,top_field_comment_en,top_field_comment_ru,random_field_id,random_field_rating,random_field_comment_en,random_field_comment_ru
+case_001,high grade,UNI M4-TransformerConv,F03,yes,"Cellular atypia, HSIL","клеточная атипия, hsil",F02,insufficient,Fragment of surface epithelium with possible atypia,фрагмент покровного эпителия с подозрением на атипию
+case_002,normal/inflammation,UNI M4-TransformerConv,F04,yes,Reactive changes,реактивные изменения,F03,insufficient,Field of limited diagnostic value,малоинформативный участок
+case_003,malignant,UNI M4-TransformerConv,F01,insufficient,Nuclear atypia. This area needs review at lower magnification,"наличие ядерно атипии, необходим просмотр участка на меньшем увеличении",F02,yes,Cellular atypia,клеточная атипия
+case_004,high grade,UNI M4-TransformerConv,F02,yes,Nuclear atypia,ядерная атипия,F01,yes,Nuclear atypia,ядерная атипия
+case_005,high grade,UNI M4-TransformerConv,F01,yes,Nuclear pleomorphism,ядерный полиморфизм,F03,no,"Reactive stromal changes, possibly indicative of a different diagnosis","реактивные изменения в строме, может быть характерно для другого диагноза"
+case_006,low grade,UNI M4-TransformerConv,F01,yes,Nuclear atypia,ядерная атипия,F03,no,Normal variant. Degenerative changes in the surface epithelium with possible HPV effect,"вариант нормы, дистрофические изменения в покровном эпителии с подозрением на ВПЧ"
+case_007,high grade,UNI M4-TransformerConv,F02,yes,Nuclear atypia,ядерная атипия,F03,yes,Disordered stratification with cellular and nuclear pleomorphism,"нарушение стратификации, клеточный и ядерный полиморфизм"
+case_008,low grade,UNI M4-TransformerConv,F01,yes,Disordered stratification with nuclear pleomorphism,"нарушение стратификации, ядерный полиморфизм",F02,insufficient,Limited diagnostic value. Possible glandular secretions or a cystically altered gland,"малоинформативный, в железе секрет или кистозно измененная железа"
+case_009,normal/inflammation,UNI M4-TransformerConv,F01,yes,Degenerative changes,дистрофическиие изменения,F04,yes,No cellular atypia,отсутствие клеточной атипии
+case_010,normal/inflammation,UNI M4-TransformerConv,F02,insufficient,Review at lower magnification is needed,нужно смотреть на меньшем увеличении,F01,yes,Normal variant,вариант нормы
+case_011,malignant,UNI M4-TransformerConv,F02,yes,Cellular atypia,клеточная атипия,F01,insufficient,Few cells,мало клеточных элементов
+case_012,high grade,UNI M4-TransformerConv,F03,yes,HSIL,hsil,F02,no,Uninformative fragment at the edge of the tissue section,"неинформативный кусок, край препарата"
+case_013,low grade,UNI M4-TransformerConv,F01,yes,Suspicious for LSIL,lsil подозрение,F03,yes,Squamous metaplasia with suspected LSIL,плоскоклеточная метоплазия с подозрением на lsil
+case_014,malignant,UNI M4-TransformerConv,F01,insufficient,Lower magnification is needed. Suspicious for malignant transformation,"необходимо меньшее увеличение, подозрение на малигнизацию",F04,yes,Pleomorphism and nuclear atypia,"полиморфизм, ядерная атипия"
+case_015,low grade,UNI M4-TransformerConv,F02,insufficient,Tissue edge,край ткани,F03,yes,Cellular pleomorphism and nuclear atypia,"клеточный полиморфизм, ядерная атипия"
+case_016,malignant,UNI M4-TransformerConv,F01,insufficient,Atypical mitotic figures are present. A wider field of view is needed,"есть патологические митозы, необходимо большее поле зрения",F03,no,Edge of the tissue section,край препарата
+case_017,high grade,UNI M4-TransformerConv,F01,yes,Nuclear pleomorphism,ядерный полиморфизм,F02,insufficient,An area of stroma,участок стромы
+case_018,malignant,UNI M4-TransformerConv,F04,yes,Cellular pleomorphism and nuclear atypia,клеточный полиморфизм и ядерная атипия,F02,yes,Nuclear pleomorphism,ядерный полиморфизм
+case_019,normal/inflammation,UNI M4-TransformerConv,F01,yes,Degenerative changes in the surface epithelium,дистрофические изменения в покровном эпителии,F02,insufficient,Blood in the field of view,в поле зрения кровь
+case_020,normal/inflammation,UNI M4-TransformerConv,F02,yes,,,F01,insufficient,Stroma in this field,на патче строма
+case_021,low grade,UNI M4-TransformerConv,F03,yes,Dystrophic leukoplakia and nuclear atypia,"дистрофическая лейкоплакия, ядерная атипия",F01,insufficient,A wider field of view is needed,нужно большее поле зрения
+case_022,malignant,UNI M4-TransformerConv,F03,yes,Nuclear pleomorphism,ядерный полиморфизм,F02,yes,Nuclear pleomorphism,ядерный полиморфизм
+case_023,normal/inflammation,UNI M4-TransformerConv,F03,insufficient,Edge of the tissue section,край препарата,F02,yes,Connective tissue without atypia,"соединительная ткань, нет атипии"
+case_024,low grade,UNI M4-TransformerConv,F03,insufficient,Edge of the tissue section,край преперата,F01,insufficient,Edge of the tissue section,край  препарата

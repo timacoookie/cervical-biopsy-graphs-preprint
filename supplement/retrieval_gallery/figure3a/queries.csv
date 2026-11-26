@@ -1,0 +1,5 @@
+query_row,wsi,patch_id,local_class,x0_l0,y0_l0,x1_l0,y1_l0,mpp_x,mpp_y
+5,IC-CX-00002-01,IC-CX-00002-01:L0-origin-0-physical112um-halfopen-v1:r14:c66,low_grade,29568.0,6272.0,30016.0,6720.0,0.25,0.25
+9,IC-CX-00002-01,IC-CX-00002-01:L0-origin-0-physical112um-halfopen-v1:r15:c68,low_grade,30464.0,6720.0,30912.0,7168.0,0.25,0.25
+10,IC-CX-00002-01,IC-CX-00002-01:L0-origin-0-physical112um-halfopen-v1:r16:c65,low_grade,29120.0,7168.0,29568.0,7616.0,0.25,0.25
+16,IC-CX-00002-01,IC-CX-00002-01:L0-origin-0-physical112um-halfopen-v1:r19:c62,low_grade,27776.0,8512.0,28224.0,8960.0,0.25,0.25

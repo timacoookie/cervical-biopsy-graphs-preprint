@@ -1,0 +1,10 @@
+{
+  "index": "../inputs/cervical/index.csv",
+  "halo_directory": "../inputs/halo",
+  "grandqc_weights": "../weights/GrandQC_MPP1.pth",
+  "phikon_snapshot": "../weights/phikon-v2/2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd",
+  "uni_snapshot": "../weights/UNI/b55a5ec6cade1a39edfe6534189a9b8ca7a022f0",
+  "output": "../derived",
+  "train_tissue_manifest": "../inputs/train_masks/grandqc_tissue_only_manifest.csv",
+  "valid_tissue_manifest": "../inputs/valid_masks/grandqc_tissue_only_manifest.csv"
+}

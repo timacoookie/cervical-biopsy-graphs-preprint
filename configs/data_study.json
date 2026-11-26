@@ -1,0 +1,267 @@
+{
+  "index_sha256": "1c8944ac3ea7c3e42cc77cd81132b5182bdf89298d86429452182cd63b121f89",
+  "split_counts": {
+    "train": 1164,
+    "valid": 574,
+    "test": 801
+  },
+  "selection": {
+    "grid_version": "L0-origin-0-physical112um-halfopen-v1",
+    "field_um": 112,
+    "stride_um": 112,
+    "target_side_px": 224,
+    "target_mpp": 0.5,
+    "context_budget": 500,
+    "normal_budget": 4000,
+    "strata_side_windows": 16,
+    "seed": 42,
+    "refill_after_qc": false
+  },
+  "excluded_image_index_rows": [
+    30,
+    1964
+  ],
+  "halo_status_by_index_row": {
+    "613": "EMPTY_SOURCE",
+    "1478": "EMPTY_SOURCE",
+    "2039": "EMPTY_SOURCE",
+    "852": "ERROR",
+    "2136": "EMPTY_SOURCE"
+  },
+  "exclude_from_p": [
+    {
+      "index_row": 418,
+      "split": "train",
+      "grid_row": 144,
+      "grid_col": 31,
+      "N_pair": 10,
+      "N_density": 0,
+      "reason": "density_domain_no_selected_nuclei"
+    },
+    {
+      "index_row": 958,
+      "split": "train",
+      "grid_row": 15,
+      "grid_col": 99,
+      "N_pair": 10,
+      "N_density": 0,
+      "reason": "density_domain_no_selected_nuclei"
+    },
+    {
+      "index_row": 958,
+      "split": "train",
+      "grid_row": 22,
+      "grid_col": 106,
+      "N_pair": 13,
+      "N_density": 0,
+      "reason": "density_domain_no_selected_nuclei"
+    },
+    {
+      "index_row": 1068,
+      "split": "train",
+      "grid_row": 62,
+      "grid_col": 40,
+      "N_pair": 11,
+      "N_density": 0,
+      "reason": "density_domain_no_selected_nuclei"
+    },
+    {
+      "index_row": 1307,
+      "split": "train",
+      "grid_row": 73,
+      "grid_col": 10,
+      "N_pair": 10,
+      "N_density": 0,
+      "reason": "density_domain_no_selected_nuclei"
+    },
+    {
+      "index_row": 1531,
+      "split": "train",
+      "grid_row": 49,
+      "grid_col": 145,
+      "N_pair": 11,
+      "N_density": 0,
+      "reason": "density_domain_no_selected_nuclei"
+    },
+    {
+      "index_row": 1531,
+      "split": "train",
+      "grid_row": 72,
+      "grid_col": 161,
+      "N_pair": 12,
+      "N_density": 0,
+      "reason": "density_domain_no_selected_nuclei"
+    },
+    {
+      "index_row": 1531,
+      "split": "train",
+      "grid_row": 80,
+      "grid_col": 172,
+      "N_pair": 13,
+      "N_density": 0,
+      "reason": "density_domain_no_selected_nuclei"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 102,
+      "grid_col": 126,
+      "N_pair": 273,
+      "N_density": 271,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 102,
+      "grid_col": 127,
+      "N_pair": 349,
+      "N_density": 349,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 105,
+      "grid_col": 126,
+      "N_pair": 220,
+      "N_density": 220,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 105,
+      "grid_col": 127,
+      "N_pair": 276,
+      "N_density": 276,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 106,
+      "grid_col": 126,
+      "N_pair": 248,
+      "N_density": 248,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 106,
+      "grid_col": 127,
+      "N_pair": 226,
+      "N_density": 226,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 106,
+      "grid_col": 128,
+      "N_pair": 286,
+      "N_density": 285,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 107,
+      "grid_col": 126,
+      "N_pair": 204,
+      "N_density": 203,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 107,
+      "grid_col": 127,
+      "N_pair": 269,
+      "N_density": 269,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 108,
+      "grid_col": 124,
+      "N_pair": 157,
+      "N_density": 145,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 108,
+      "grid_col": 127,
+      "N_pair": 128,
+      "N_density": 128,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 112,
+      "grid_col": 123,
+      "N_pair": 187,
+      "N_density": 184,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 116,
+      "grid_col": 123,
+      "N_pair": 179,
+      "N_density": 166,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 121,
+      "grid_col": 112,
+      "N_pair": 87,
+      "N_density": 87,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 5,
+      "split": "valid",
+      "grid_row": 121,
+      "grid_col": 116,
+      "N_pair": 66,
+      "N_density": 64,
+      "reason": "reviewed_massive_near_overlap"
+    },
+    {
+      "index_row": 374,
+      "split": "valid",
+      "grid_row": 164,
+      "grid_col": 193,
+      "N_pair": 14,
+      "N_density": 0,
+      "reason": "density_domain_no_selected_nuclei"
+    },
+    {
+      "index_row": 374,
+      "split": "valid",
+      "grid_row": 166,
+      "grid_col": 203,
+      "N_pair": 10,
+      "N_density": 0,
+      "reason": "density_domain_no_selected_nuclei"
+    },
+    {
+      "index_row": 374,
+      "split": "valid",
+      "grid_row": 20,
+      "grid_col": 193,
+      "N_pair": 10,
+      "N_density": 0,
+      "reason": "density_domain_no_selected_nuclei"
+    }
+  ]
+}

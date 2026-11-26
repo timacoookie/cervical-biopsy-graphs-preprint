@@ -1,0 +1,78 @@
+﻿case_id,field_id,reference_class,selection_source,top_for_models,rating_before_map,field_comment_en,field_comment_ru
+case_001,F01,high grade,model-selected,Phikon-v2 M1,yes,Cellular atypia,клеточная атипия
+case_001,F02,high grade,random control,,insufficient,Fragment of surface epithelium with possible atypia,фрагмент покровного эпителия с подозрением на атипию
+case_001,F03,high grade,model-selected,Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv | UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,"Cellular atypia, HSIL","клеточная атипия, hsil"
+case_002,F01,normal/inflammation,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,yes,Largely normal surface epithelium,в целом нормальный покровный эпителий
+case_002,F02,normal/inflammation,model-selected,UNI M1 | UNI M4-GINE,yes,Largely normal surface epithelium,в целом нормальный покровный эпителий
+case_002,F03,normal/inflammation,random control,,insufficient,Field of limited diagnostic value,малоинформативный участок
+case_002,F04,normal/inflammation,model-selected,UNI M4-TransformerConv,yes,Reactive changes,реактивные изменения
+case_003,F01,malignant,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,insufficient,Nuclear atypia. This area needs review at lower magnification,"наличие ядерно атипии, необходим просмотр участка на меньшем увеличении"
+case_003,F02,malignant,random control,,yes,Cellular atypia,клеточная атипия
+case_003,F03,malignant,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,yes,Cellular atypia with visible atypical mitotic figures,"клеточная атипия, видны патологические  митозы"
+case_004,F01,high grade,random control,,yes,Nuclear atypia,ядерная атипия
+case_004,F02,high grade,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,Nuclear atypia,ядерная атипия
+case_004,F03,high grade,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,yes,Nuclear atypia and atypical mitotic figures,"ядерная атипия, патологические митозы"
+case_005,F01,high grade,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,Nuclear pleomorphism,ядерный полиморфизм
+case_005,F02,high grade,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE,yes,Nuclear pleomorphism,ядерный полиморфизм
+case_005,F03,high grade,random control,,no,"Reactive stromal changes, possibly indicative of a different diagnosis","реактивные изменения в строме, может быть характерно для другого диагноза"
+case_005,F04,high grade,model-selected,Phikon-v2 M4-TransformerConv,yes,Suspicious for squamous cell carcinoma,подозрение на плоскоклеточную карциному
+case_006,F01,low grade,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,Nuclear atypia,ядерная атипия
+case_006,F02,low grade,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,yes,Nuclear atypia,ядерная атипия
+case_006,F03,low grade,random control,,no,Normal variant. Degenerative changes in the surface epithelium with possible HPV effect,"вариант нормы, дистрофические изменения в покровном эпителии с подозрением на ВПЧ"
+case_007,F01,high grade,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,insufficient,Edge of the tissue section,край препарата
+case_007,F02,high grade,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,Nuclear atypia,ядерная атипия
+case_007,F03,high grade,random control,,yes,Disordered stratification with cellular and nuclear pleomorphism,"нарушение стратификации, клеточный и ядерный полиморфизм"
+case_008,F01,low grade,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv | UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,Disordered stratification with nuclear pleomorphism,"нарушение стратификации, ядерный полиморфизм"
+case_008,F02,low grade,random control,,insufficient,Limited diagnostic value. Possible glandular secretions or a cystically altered gland,"малоинформативный, в железе секрет или кистозно измененная железа"
+case_009,F01,normal/inflammation,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,Degenerative changes,дистрофическиие изменения
+case_009,F02,normal/inflammation,model-selected,Phikon-v2 M1,no,Uninformative field at the edge of the tissue section,"неинформативно, край препарата"
+case_009,F03,normal/inflammation,model-selected,Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,yes,Degenerative changes,дистрофические изменения
+case_009,F04,normal/inflammation,random control,,yes,No cellular atypia,отсутствие клеточной атипии
+case_010,F01,normal/inflammation,random control,,yes,Normal variant,вариант нормы
+case_010,F02,normal/inflammation,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,insufficient,Review at lower magnification is needed,нужно смотреть на меньшем увеличении
+case_010,F03,normal/inflammation,model-selected,Phikon-v2 M4-TransformerConv,insufficient,Review at lower magnification is needed,нужно смотреть на меньшем увеличении
+case_011,F01,malignant,random control,,insufficient,Few cells,мало клеточных элементов
+case_011,F02,malignant,model-selected,Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv | UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,Cellular atypia,клеточная атипия
+case_011,F03,malignant,model-selected,Phikon-v2 M1,yes,Cellular atypia,клеточная атипия
+case_012,F01,high grade,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,yes,Cellular atypia and nuclear pleomorphism,"клеточная атипия, ядерные полиморфизм"
+case_012,F02,high grade,random control,,no,Uninformative fragment at the edge of the tissue section,"неинформативный кусок, край препарата"
+case_012,F03,high grade,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,HSIL,hsil
+case_013,F01,low grade,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,Suspicious for LSIL,lsil подозрение
+case_013,F02,low grade,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,insufficient,The field is too small,слишком маленький участок
+case_013,F03,low grade,random control,,yes,Squamous metaplasia with suspected LSIL,плоскоклеточная метоплазия с подозрением на lsil
+case_014,F01,malignant,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,insufficient,Lower magnification is needed. Suspicious for malignant transformation,"необходимо меньшее увеличение, подозрение на малигнизацию"
+case_014,F02,malignant,model-selected,Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,insufficient,Fragment of limited diagnostic value,малоинформативный фрагмент
+case_014,F03,malignant,model-selected,Phikon-v2 M1,yes,Nuclear atypia,ядерная атипия
+case_014,F04,malignant,random control,,yes,Pleomorphism and nuclear atypia,"полиморфизм, ядерная атипия"
+case_015,F01,low grade,model-selected,Phikon-v2 M1,yes,Nuclear atypia,ядерная атипия
+case_015,F02,low grade,model-selected,Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv | UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,insufficient,Tissue edge,край ткани
+case_015,F03,low grade,random control,,yes,Cellular pleomorphism and nuclear atypia,"клеточный полиморфизм, ядерная атипия"
+case_016,F01,malignant,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,insufficient,Atypical mitotic figures are present. A wider field of view is needed,"есть патологические митозы, необходимо большее поле зрения"
+case_016,F02,malignant,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,insufficient,Atypical mitotic figures are present. A wider field of view is needed,"есть патологические митозы, необходимо большее поле зрения"
+case_016,F03,malignant,random control,,no,Edge of the tissue section,край препарата
+case_017,F01,high grade,model-selected,UNI M4-TransformerConv,yes,Nuclear pleomorphism,ядерный полиморфизм
+case_017,F02,high grade,random control,,insufficient,An area of stroma,участок стромы
+case_017,F03,high grade,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,yes,Severe dysplasia and nuclear pleomorphism,"тяжелая дисплазия, ядерный полиморфизм"
+case_017,F04,high grade,model-selected,UNI M1 | UNI M4-GINE,yes,"Cellular atypia and nuclear pleomorphism, with possible keratin pearl formation","клеточная атипия, ядерный полиморфизм, жемчужина (подозрение на формирование)"
+case_018,F01,malignant,model-selected,Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,yes,Cellular atypia and nuclear pleomorphism,клеточная атипия и ядерный полиморфизм
+case_018,F02,malignant,random control,,yes,Nuclear pleomorphism,ядерный полиморфизм
+case_018,F03,malignant,model-selected,Phikon-v2 M1,yes,Nuclear atypia and cellular pleomorphism,ядерная атипия и клеточный полиморфизм
+case_018,F04,malignant,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,Cellular pleomorphism and nuclear atypia,клеточный полиморфизм и ядерная атипия
+case_019,F01,normal/inflammation,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,Degenerative changes in the surface epithelium,дистрофические изменения в покровном эпителии
+case_019,F02,normal/inflammation,random control,,insufficient,Blood in the field of view,в поле зрения кровь
+case_019,F03,normal/inflammation,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,yes,Degenerative changes in the surface epithelium with indirect signs of HPV effect,"дистрофические изменения в покровном эпителии, косвенные признаки поражения ВПЧ"
+case_020,F01,normal/inflammation,random control,,insufficient,Stroma in this field,на патче строма
+case_020,F02,normal/inflammation,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv | UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,,
+case_021,F01,low grade,random control,,insufficient,A wider field of view is needed,нужно большее поле зрения
+case_021,F02,low grade,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,yes,Features of LSIL and nuclear pleomorphism,"видны призннаки lsil, ядерный полиморфизм"
+case_021,F03,low grade,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,Dystrophic leukoplakia and nuclear atypia,"дистрофическая лейкоплакия, ядерная атипия"
+case_022,F01,malignant,model-selected,Phikon-v2 M1 | Phikon-v2 M4-TransformerConv,yes,Nuclear pleomorphism,ядерный полиморфизм
+case_022,F02,malignant,random control,,yes,Nuclear pleomorphism,ядерный полиморфизм
+case_022,F03,malignant,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,yes,Nuclear pleomorphism,ядерный полиморфизм
+case_022,F04,malignant,model-selected,Phikon-v2 M4-GINE,yes,Nuclear pleomorphism,ядерный полиморфизм
+case_023,F01,normal/inflammation,model-selected,Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,insufficient,Edge of the tissue section,край препарата
+case_023,F02,normal/inflammation,random control,,yes,Connective tissue without atypia,"соединительная ткань, нет атипии"
+case_023,F03,normal/inflammation,model-selected,Phikon-v2 M1 | UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,insufficient,Edge of the tissue section,край препарата
+case_024,F01,low grade,random control,,insufficient,Edge of the tissue section,край  препарата
+case_024,F02,low grade,model-selected,Phikon-v2 M1 | Phikon-v2 M4-GINE | Phikon-v2 M4-TransformerConv,yes,Slight cellular atypia,незначительная клеточная атипия
+case_024,F03,low grade,model-selected,UNI M1 | UNI M4-GINE | UNI M4-TransformerConv,insufficient,Edge of the tissue section,край преперата

@@ -1,0 +1,60 @@
+{
+  "image_encoders": [
+    "phikon",
+    "uni"
+  ],
+  "teachers": [
+    "gine",
+    "tc"
+  ],
+  "arms_per_encoder": [
+    "image_only",
+    "own_gine",
+    "own_tc",
+    "donor_gine",
+    "donor_tc"
+  ],
+  "head_seeds": [
+    20261111,
+    20261112,
+    20261113
+  ],
+  "donor_mapping_seeds": {
+    "train": 190131,
+    "valid": 190132
+  },
+  "fit": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "checkpoint": "fixed_final_update",
+    "epochs": 16,
+    "eps": 1e-08,
+    "logical_batch": 4096,
+    "lr_final": 5e-05,
+    "lr_initial": 0.0005,
+    "objective": "class_wsi_equal_weighted_cross_entropy",
+    "optimizer": "AdamW",
+    "precision": "float32_no_TF32",
+    "scale_fit": "train_only_unweighted_population_standard_deviation",
+    "scale_floor_replace_with_one": 1e-06,
+    "schedule": "cosine_by_optimizer_step",
+    "train_order": "once_per_epoch_without_replacement",
+    "weight_decay_matrix_only": 0.0001
+  },
+  "bootstrap": {
+    "interval": "paired_percentile_95",
+    "percentile_method": "linear",
+    "replicates": 2000,
+    "resample": "whole_valid_WSI_with_replacement",
+    "seed": 190150
+  },
+  "class_order": [
+    "normal_inflammation",
+    "low_grade",
+    "high_grade",
+    "malignant"
+  ],
+  "validation_batch": 22537
+}

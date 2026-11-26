@@ -1,0 +1,866 @@
+[
+  {
+    "adapter_lambda": null,
+    "branch": "M0",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M0",
+    "run_id": "phikon/M0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": null,
+    "branch": "M0",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M0",
+    "run_id": "phikon/M0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": null,
+    "branch": "M0",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M0",
+    "run_id": "phikon/M0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": null,
+    "branch": "M1",
+    "c18": true,
+    "encoder": "phikon",
+    "representation_id": "phikon/M1",
+    "run_id": "phikon/M1/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": null,
+    "branch": "M1",
+    "c18": true,
+    "encoder": "phikon",
+    "representation_id": "phikon/M1",
+    "run_id": "phikon/M1/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": null,
+    "branch": "M1",
+    "c18": true,
+    "encoder": "phikon",
+    "representation_id": "phikon/M1",
+    "run_id": "phikon/M1/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M2",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M2-L0.3",
+    "run_id": "phikon/M2-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M2",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M2-L0.3",
+    "run_id": "phikon/M2-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M2",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M2-L0.3",
+    "run_id": "phikon/M2-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M2",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M2-L1.0",
+    "run_id": "phikon/M2-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M2",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M2-L1.0",
+    "run_id": "phikon/M2-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M2",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M2-L1.0",
+    "run_id": "phikon/M2-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M3-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M3-GINE-L0.3",
+    "run_id": "phikon/M3-GINE-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M3-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M3-GINE-L0.3",
+    "run_id": "phikon/M3-GINE-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M3-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M3-GINE-L0.3",
+    "run_id": "phikon/M3-GINE-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M3-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M3-GINE-L1.0",
+    "run_id": "phikon/M3-GINE-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M3-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M3-GINE-L1.0",
+    "run_id": "phikon/M3-GINE-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M3-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M3-GINE-L1.0",
+    "run_id": "phikon/M3-GINE-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M3-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M3-TC-L0.3",
+    "run_id": "phikon/M3-TC-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M3-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M3-TC-L0.3",
+    "run_id": "phikon/M3-TC-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M3-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M3-TC-L0.3",
+    "run_id": "phikon/M3-TC-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M3-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M3-TC-L1.0",
+    "run_id": "phikon/M3-TC-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M3-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M3-TC-L1.0",
+    "run_id": "phikon/M3-TC-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M3-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M3-TC-L1.0",
+    "run_id": "phikon/M3-TC-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M4-GINE",
+    "c18": true,
+    "encoder": "phikon",
+    "representation_id": "phikon/M4-GINE-L0.3",
+    "run_id": "phikon/M4-GINE-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M4-GINE",
+    "c18": true,
+    "encoder": "phikon",
+    "representation_id": "phikon/M4-GINE-L0.3",
+    "run_id": "phikon/M4-GINE-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M4-GINE",
+    "c18": true,
+    "encoder": "phikon",
+    "representation_id": "phikon/M4-GINE-L0.3",
+    "run_id": "phikon/M4-GINE-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M4-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M4-GINE-L1.0",
+    "run_id": "phikon/M4-GINE-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M4-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M4-GINE-L1.0",
+    "run_id": "phikon/M4-GINE-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M4-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M4-GINE-L1.0",
+    "run_id": "phikon/M4-GINE-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M4-TC",
+    "c18": true,
+    "encoder": "phikon",
+    "representation_id": "phikon/M4-TC-L0.3",
+    "run_id": "phikon/M4-TC-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M4-TC",
+    "c18": true,
+    "encoder": "phikon",
+    "representation_id": "phikon/M4-TC-L0.3",
+    "run_id": "phikon/M4-TC-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M4-TC",
+    "c18": true,
+    "encoder": "phikon",
+    "representation_id": "phikon/M4-TC-L0.3",
+    "run_id": "phikon/M4-TC-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M4-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M4-TC-L1.0",
+    "run_id": "phikon/M4-TC-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M4-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M4-TC-L1.0",
+    "run_id": "phikon/M4-TC-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M4-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M4-TC-L1.0",
+    "run_id": "phikon/M4-TC-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M5-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M5-GINE-L0.3",
+    "run_id": "phikon/M5-GINE-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M5-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M5-GINE-L0.3",
+    "run_id": "phikon/M5-GINE-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M5-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M5-GINE-L0.3",
+    "run_id": "phikon/M5-GINE-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M5-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M5-GINE-L1.0",
+    "run_id": "phikon/M5-GINE-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M5-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M5-GINE-L1.0",
+    "run_id": "phikon/M5-GINE-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M5-GINE",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M5-GINE-L1.0",
+    "run_id": "phikon/M5-GINE-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M5-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M5-TC-L0.3",
+    "run_id": "phikon/M5-TC-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M5-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M5-TC-L0.3",
+    "run_id": "phikon/M5-TC-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M5-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M5-TC-L0.3",
+    "run_id": "phikon/M5-TC-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M5-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M5-TC-L1.0",
+    "run_id": "phikon/M5-TC-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M5-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M5-TC-L1.0",
+    "run_id": "phikon/M5-TC-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M5-TC",
+    "c18": false,
+    "encoder": "phikon",
+    "representation_id": "phikon/M5-TC-L1.0",
+    "run_id": "phikon/M5-TC-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": null,
+    "branch": "M0",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M0",
+    "run_id": "uni/M0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": null,
+    "branch": "M0",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M0",
+    "run_id": "uni/M0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": null,
+    "branch": "M0",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M0",
+    "run_id": "uni/M0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": null,
+    "branch": "M1",
+    "c18": true,
+    "encoder": "uni",
+    "representation_id": "uni/M1",
+    "run_id": "uni/M1/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": null,
+    "branch": "M1",
+    "c18": true,
+    "encoder": "uni",
+    "representation_id": "uni/M1",
+    "run_id": "uni/M1/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": null,
+    "branch": "M1",
+    "c18": true,
+    "encoder": "uni",
+    "representation_id": "uni/M1",
+    "run_id": "uni/M1/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M2",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M2-L0.3",
+    "run_id": "uni/M2-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M2",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M2-L0.3",
+    "run_id": "uni/M2-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M2",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M2-L0.3",
+    "run_id": "uni/M2-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M2",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M2-L1.0",
+    "run_id": "uni/M2-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M2",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M2-L1.0",
+    "run_id": "uni/M2-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M2",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M2-L1.0",
+    "run_id": "uni/M2-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M3-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M3-GINE-L0.3",
+    "run_id": "uni/M3-GINE-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M3-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M3-GINE-L0.3",
+    "run_id": "uni/M3-GINE-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M3-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M3-GINE-L0.3",
+    "run_id": "uni/M3-GINE-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M3-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M3-GINE-L1.0",
+    "run_id": "uni/M3-GINE-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M3-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M3-GINE-L1.0",
+    "run_id": "uni/M3-GINE-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M3-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M3-GINE-L1.0",
+    "run_id": "uni/M3-GINE-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M3-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M3-TC-L0.3",
+    "run_id": "uni/M3-TC-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M3-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M3-TC-L0.3",
+    "run_id": "uni/M3-TC-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M3-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M3-TC-L0.3",
+    "run_id": "uni/M3-TC-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M3-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M3-TC-L1.0",
+    "run_id": "uni/M3-TC-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M3-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M3-TC-L1.0",
+    "run_id": "uni/M3-TC-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M3-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M3-TC-L1.0",
+    "run_id": "uni/M3-TC-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M4-GINE",
+    "c18": true,
+    "encoder": "uni",
+    "representation_id": "uni/M4-GINE-L0.3",
+    "run_id": "uni/M4-GINE-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M4-GINE",
+    "c18": true,
+    "encoder": "uni",
+    "representation_id": "uni/M4-GINE-L0.3",
+    "run_id": "uni/M4-GINE-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M4-GINE",
+    "c18": true,
+    "encoder": "uni",
+    "representation_id": "uni/M4-GINE-L0.3",
+    "run_id": "uni/M4-GINE-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M4-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M4-GINE-L1.0",
+    "run_id": "uni/M4-GINE-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M4-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M4-GINE-L1.0",
+    "run_id": "uni/M4-GINE-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M4-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M4-GINE-L1.0",
+    "run_id": "uni/M4-GINE-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M4-TC",
+    "c18": true,
+    "encoder": "uni",
+    "representation_id": "uni/M4-TC-L0.3",
+    "run_id": "uni/M4-TC-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M4-TC",
+    "c18": true,
+    "encoder": "uni",
+    "representation_id": "uni/M4-TC-L0.3",
+    "run_id": "uni/M4-TC-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M4-TC",
+    "c18": true,
+    "encoder": "uni",
+    "representation_id": "uni/M4-TC-L0.3",
+    "run_id": "uni/M4-TC-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M4-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M4-TC-L1.0",
+    "run_id": "uni/M4-TC-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M4-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M4-TC-L1.0",
+    "run_id": "uni/M4-TC-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M4-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M4-TC-L1.0",
+    "run_id": "uni/M4-TC-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M5-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M5-GINE-L0.3",
+    "run_id": "uni/M5-GINE-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M5-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M5-GINE-L0.3",
+    "run_id": "uni/M5-GINE-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M5-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M5-GINE-L0.3",
+    "run_id": "uni/M5-GINE-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M5-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M5-GINE-L1.0",
+    "run_id": "uni/M5-GINE-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M5-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M5-GINE-L1.0",
+    "run_id": "uni/M5-GINE-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M5-GINE",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M5-GINE-L1.0",
+    "run_id": "uni/M5-GINE-L1.0/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M5-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M5-TC-L0.3",
+    "run_id": "uni/M5-TC-L0.3/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M5-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M5-TC-L0.3",
+    "run_id": "uni/M5-TC-L0.3/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 0.3,
+    "branch": "M5-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M5-TC-L0.3",
+    "run_id": "uni/M5-TC-L0.3/seed-20260428",
+    "seed": 20260428
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M5-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M5-TC-L1.0",
+    "run_id": "uni/M5-TC-L1.0/seed-20260426",
+    "seed": 20260426
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M5-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M5-TC-L1.0",
+    "run_id": "uni/M5-TC-L1.0/seed-20260427",
+    "seed": 20260427
+  },
+  {
+    "adapter_lambda": 1.0,
+    "branch": "M5-TC",
+    "c18": false,
+    "encoder": "uni",
+    "representation_id": "uni/M5-TC-L1.0",
+    "run_id": "uni/M5-TC-L1.0/seed-20260428",
+    "seed": 20260428
+  }
+]

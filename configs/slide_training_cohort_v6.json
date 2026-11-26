@@ -1,0 +1,12 @@
+{
+  "train": {
+    "slides": 1162,
+    "windows": 1489089,
+    "ordered_bags_sha256": "6b2ee5ad9bcd14583845c6dee00426383ed9b7130d261edaefb4aa2bb19713fe"
+  },
+  "valid": {
+    "slides": 573,
+    "windows": 732843,
+    "ordered_bags_sha256": "458a187fa922e660146400698f0931aeaaa6885c24e0d6ee3a15db41bd517435"
+  }
+}

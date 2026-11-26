@@ -1,0 +1,17 @@
+{
+  "schema": "icaird-v6-test-v1",
+  "counts": {
+    "official": 801,
+    "complete": 798,
+    "no_tissue": 3,
+    "heads": 96
+  },
+  "official_sha256": "ad13a02ff51c646307034d4db31b13ac32b6d9496e101ef25831fefabad20294",
+  "complete_sha256": "2791b904a8757624a2cbf22f424e97b8801ee9ccc6573f4de47e956c3220313c",
+  "no_tissue_sha256": "6baf10cc541835d132345befb940de9fa69559a3ff3c114ec16302d5ee9c8232",
+  "window_counts_and_order_sha256": "fef4ea8397e0ce83507bd7f9ae86747e3e67c59f95c7e3cddf26ccb62ced6f9b",
+  "label_site_protocol_sha256": "15aa0546f4c9a9b035f1ca442d2b77b48441ecfe17b46e4ab22be49d25d1e8f0",
+  "runs_sha256": "1dc02b823a399b09543c8ed85dce5955bc8de55bbc8242190109b03a731004e2",
+  "protocol_sha256": "3e7f323cfb502e4eaa5d0c6378ecd64c3c722aa72cd7c502a11bf63e8166b32b",
+  "predictions_csv_sha256": "8541a2b254d940f6508f934ff7749a540b33614c32199d04ce8299588509c8ee"
+}

@@ -1,0 +1,25 @@
+﻿case_id,reference_class,displayed_model,whole_map_comment_en,whole_map_comment_ru
+case_001,high grade,UNI M4-TransformerConv,Attention was distributed appropriately.,внимание распределено вернр
+case_002,normal/inflammation,UNI M4-TransformerConv,Attention was distributed appropriately. The model focused on areas of normal tissue.,"внимание распределено нормально, модель смотрит на нормальные участки"
+case_003,malignant,UNI M4-TransformerConv,Endometrioid carcinoma (check terminology) and squamous cell carcinoma need to be distinguished. The specimen is from the endocervical canal.,"необходим дифференциальный диагноз между эндометриодной (провеить название) и плоскоклеточной карциномами,  материал из церкивального канала"
+case_004,high grade,UNI M4-TransformerConv,"Overall, the model focused on appropriate areas but missed diagnostically relevant areas with the same morphology.","внимание модели в целом верное, но она пропускает диагностически значимые участки идентичной морфологической картины "
+case_005,high grade,UNI M4-TransformerConv,Attention was distributed appropriately.,внимание распределено верно
+case_006,low grade,UNI M4-TransformerConv,Attention was distributed appropriately.,внимание распределено верно
+case_007,high grade,UNI M4-TransformerConv,Attention was appropriately focused on changes in the surface epithelium.,внимание распределно верно к изменениям в покровном эпителии
+case_008,low grade,UNI M4-TransformerConv,"Overall, attention was distributed appropriately, although some diagnostically important areas received too little attention.","внимание распределено в целом правильно,  но местами недостаточно внимания диагностически важным зонам"
+case_009,normal/inflammation,UNI M4-TransformerConv,Attention was distributed appropriately.,внимание распределно верно
+case_010,normal/inflammation,UNI M4-TransformerConv,Attention was drawn to cellular atypia and disrupted stratification.,внимание смещено на наличие клеточной атипии и нарушение стратификации
+case_011,malignant,UNI M4-TransformerConv,"Attention was distributed appropriately, with an emphasis on the most informative areas.","внимание распределно верно, с акцентом на самые информативные части"
+case_012,high grade,UNI M4-TransformerConv,"Overall, the model distributed its attention appropriately.",внимание модели в целом распределно верно
+case_013,low grade,UNI M4-TransformerConv,"Overall, attention was distributed appropriately.",в целом внимание распределено верно
+case_014,malignant,UNI M4-TransformerConv,"The tissue fragment in the upper right is most likely necrotic. Elsewhere, attention was distributed appropriately.","спава вверху препарата скорее всего некротищированный фрагмент, в остальном внимание распределно нормально "
+case_015,low grade,UNI M4-TransformerConv,"Overall, attention was distributed appropriately.",в целом внимание распределно верно
+case_016,malignant,UNI M4-TransformerConv,"Overall, attention was appropriate. At times, the model gave too much attention to the stroma at the expense of the epithelium.","в целом внимание верное, иногда лишний акцент на строму вместо эпителия"
+case_017,high grade,UNI M4-TransformerConv,Attention was distributed appropriately.,внимание распределно верно
+case_018,malignant,UNI M4-TransformerConv,"Overall, attention was distributed appropriately.",внимание в целом распределено верно
+case_019,normal/inflammation,UNI M4-TransformerConv,"Overall, attention was distributed appropriately, but some patches containing red blood cells received high attention scores.","Внимание в целом распределено верно, но некоторые патчи содержат эритроциты с высоким вниманием "
+case_020,normal/inflammation,UNI M4-TransformerConv,The model’s attention was mostly appropriate.,практически верное внимание модели
+case_021,low grade,UNI M4-TransformerConv,The model’s attention corresponded particularly well to where a person would look.,особенно удачное совпадение внимания с реальным взглядом человека
+case_022,malignant,UNI M4-TransformerConv,"Overall, attention was distributed appropriately, but areas receiving little attention also showed clear features of malignancy.","в целом внимание распределено верно, но участки с низким вниманием также имеют ярко выраженные признаки злокачественности"
+case_023,normal/inflammation,UNI M4-TransformerConv,"Acceptable overall, with too much attention on areas that may be uninformative.","нормально, излишнее внимание к потенциально неинформативным участкам"
+case_024,low grade,UNI M4-TransformerConv,Attention was distributed appropriately.,внимание распределено верно

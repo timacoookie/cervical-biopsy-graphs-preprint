@@ -1,0 +1,13 @@
+Encoder,M4 variant,Classifier seed,Both correct,Corrected by M4,Worsened with M4,Both wrong,M1 high-risk misses (argmax / summed probability),M4 high-risk misses (argmax / summed probability)
+Phikon-v2,M4–GINE,20260426,599,8,10,181,54 / 54,48 / 48
+Phikon-v2,M4–GINE,20260427,582,32,28,156,45 / 46,43 / 44
+Phikon-v2,M4–GINE,20260428,620,9,5,164,55 / 57,52 / 52
+Phikon-v2,M4–TC,20260426,601,11,8,178,54 / 54,47 / 47
+Phikon-v2,M4–TC,20260427,604,10,6,178,45 / 46,43 / 43
+Phikon-v2,M4–TC,20260428,617,9,8,164,55 / 57,53 / 53
+UNI,M4–GINE,20260426,623,3,4,168,55 / 57,55 / 57
+UNI,M4–GINE,20260427,625,7,6,160,29 / 31,29 / 30
+UNI,M4–GINE,20260428,596,40,40,122,42 / 43,31 / 32
+UNI,M4–TC,20260426,622,3,5,168,55 / 57,56 / 57
+UNI,M4–TC,20260427,625,4,6,163,29 / 31,29 / 30
+UNI,M4–TC,20260428,595,29,41,133,42 / 43,29 / 30

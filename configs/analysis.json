@@ -1,0 +1,220 @@
+{
+  "paths": {
+    "patch_cache": "../cache",
+    "patch_features": "../runs/patch_features",
+    "pair_registry": "../supplement/diagnostic/pair_registry.csv",
+    "analysis_output": "../runs/analysis",
+    "slide_method": "slide_method.json",
+    "slide_runs": "slide_runs.json",
+    "native_clam": "../external/CLAM",
+    "models": "../inputs/inference_assets",
+    "adapters": "../inputs/inference_assets",
+    "test_features": "../runs/test_bags",
+    "forecasts": "../runs/test_predictions/predictions.jsonl",
+    "prediction_seal_digest": "../runs/test_predictions.sha256",
+    "prediction_seal": "../runs/test_predictions/seal.json",
+    "truth": "../inputs/test_truth.csv",
+    "reader_export": "../inputs/reader_reference/doctor_review.csv",
+    "sites": "../inputs/test_sites.csv",
+    "native_validation_report": "../runs/native_validation.json",
+    "analysis_reference": "analysis_reference_v6.json",
+    "v6_cohort": "slide_cohort_v6.json",
+    "v6_checkpoints": "slide_checkpoints_v6.json",
+    "qupath_bundle": "../inputs/reader_reference/doctor_review",
+    "qupath_decoder": "../inputs/reader_reference/decoder.json",
+    "qupath_selector": "../inputs/reader_reference/reference_maps.json",
+    "doctor_ledger": "../inputs/reader_reference/RENDER_INPUTS.json",
+    "doctor_units": "../inputs/reader_reference/t05/units"
+  },
+  "classes": [
+    "normal_inflammation",
+    "low_grade",
+    "high_grade",
+    "malignant"
+  ],
+  "eligible_rows": {
+    "train": 1025657,
+    "valid": 490322
+  },
+  "targets": [
+    {
+      "family": "area",
+      "loss_weight": 0.05,
+      "name": "nucleus_area_mean",
+      "unit": "um2"
+    },
+    {
+      "family": "area",
+      "loss_weight": 0.05,
+      "name": "nucleus_area_median",
+      "unit": "um2"
+    },
+    {
+      "family": "area",
+      "loss_weight": 0.05,
+      "name": "nucleus_area_std",
+      "unit": "um2"
+    },
+    {
+      "family": "area",
+      "loss_weight": 0.05,
+      "name": "nucleus_area_iqr",
+      "unit": "um2"
+    },
+    {
+      "family": "perimeter",
+      "loss_weight": 0.05,
+      "name": "nucleus_perimeter_mean",
+      "unit": "um"
+    },
+    {
+      "family": "perimeter",
+      "loss_weight": 0.05,
+      "name": "nucleus_perimeter_median",
+      "unit": "um"
+    },
+    {
+      "family": "perimeter",
+      "loss_weight": 0.05,
+      "name": "nucleus_perimeter_std",
+      "unit": "um"
+    },
+    {
+      "family": "perimeter",
+      "loss_weight": 0.05,
+      "name": "nucleus_perimeter_iqr",
+      "unit": "um"
+    },
+    {
+      "family": "roundness",
+      "loss_weight": 0.05,
+      "name": "nucleus_roundness_mean",
+      "unit": "HALO_roundness"
+    },
+    {
+      "family": "roundness",
+      "loss_weight": 0.05,
+      "name": "nucleus_roundness_median",
+      "unit": "HALO_roundness"
+    },
+    {
+      "family": "roundness",
+      "loss_weight": 0.05,
+      "name": "nucleus_roundness_std",
+      "unit": "HALO_roundness"
+    },
+    {
+      "family": "roundness",
+      "loss_weight": 0.05,
+      "name": "nucleus_roundness_iqr",
+      "unit": "HALO_roundness"
+    },
+    {
+      "family": "density",
+      "loss_weight": 0.2,
+      "name": "density_per_mm2",
+      "unit": "HALO_objects/mm2"
+    },
+    {
+      "family": "nearest_neighbor",
+      "loss_weight": 0.1,
+      "name": "nn_median_um",
+      "unit": "um"
+    },
+    {
+      "family": "nearest_neighbor",
+      "loss_weight": 0.1,
+      "name": "nn_iqr_um",
+      "unit": "um"
+    }
+  ],
+  "probe": {
+    "probe_seeds": [
+      2718,
+      31415,
+      161803
+    ],
+    "ridge_device": "cuda",
+    "ridge_block": 32768,
+    "block": 4096,
+    "ridge": {
+      "alpha_effective": "lambda_times_sum_available_training_weights",
+      "device": "cuda",
+      "expected_composite_models": 4,
+      "expected_grid_configs": 28,
+      "family_weights_modify_ridge_penalty": false,
+      "fit_intercept": true,
+      "lambdas": [
+        1e-06,
+        1e-05,
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        1
+      ],
+      "objective": "weighted_mean_squared_error_plus_lambda_l2",
+      "penalize_intercept": false,
+      "reference_device": "cuda",
+      "reference_dtype": "float64",
+      "select_lambda_per_target": true,
+      "selection_metric": "primary_valid_R2_per_target",
+      "tie_absolute_tolerance": 1e-06,
+      "tie_rule": "larger_lambda",
+      "undefined_R2_fallback": "primary_valid_MAE_with_explicit_flag"
+    },
+    "mlp": {
+      "layers": [
+        1024,
+        256,
+        15
+      ],
+      "activation": "ReLU",
+      "fixed_loss": "Huber",
+      "fixed_optimizer": "SGD",
+      "learning_rate_by_scheme": {
+        "class_equal": 0.1,
+        "class_wsi_equal": 0.01
+      },
+      "max_epochs": 200,
+      "early_stopping": {
+        "best_checkpoint_rule": "strict_maximum_score_independent_of_patience_delta",
+        "exact_tie": "earlier_epoch",
+        "metric": "primary_valid_family_R2",
+        "min_delta": 0.0001,
+        "mode": "max",
+        "patience_epochs": 20
+      }
+    },
+    "bootstrap": {
+      "confidence_level": 0.95,
+      "interval": "percentile",
+      "paired": true,
+      "replicates": 1000,
+      "resample_windows_independently": false,
+      "reuse_cluster_sufficient_statistics": true,
+      "seed": 20261021,
+      "unit": "WSI"
+    },
+    "tf32": true,
+    "scaler_block": 65536
+  },
+  "deletion": {
+    "fractions": [
+      0,
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "repeats": 20,
+    "max_attempts": 1000,
+    "tissue_atol": 0.05
+  },
+  "retrieval_runtime": {
+    "search_device": "auto",
+    "memory_reserve_fraction": 0.3
+  },
+  "attention_device": "cuda"
+}
